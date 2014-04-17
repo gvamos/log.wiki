@@ -1,12 +1,19 @@
 Welcome to the log wiki!
 
-Syntilla: 14 hours.
+Syntilla: 20 hours:  Tool chain integration eclipse/github
 
+* 4/17/14: 3 hours at home.  Borrowed windows machine.  Managed to port Bluetooth discovery program.
+* 4/16/14: 3 hours at home.  Investigating eclipse github problem.
 * 4/14/14: 3 hours at Syntilla.  Installed Eclipse plugins, but cannot download project to Windows.
 * 4/13/14: 4 hours at home.  Install plugins in Eclipse to match tutorials.  Demonstrate project download.
 * 4/12/14: 3 Hours at home.  Egit tutorials.
 * 4/09/14: 1 hour at home.  BluetoothETP works from BlueRaven.
 * 4/08/14: 3 hours at Syntilla.  First Android setup, start github.
+
+Solution:
+Use new project -> Android project from existing code:  Point to cloned git repository.
+This does not alter the repository content, but creates the concept of a new Eclipse android project 
+in the "Eclipse Workspace".  This was not obvious.
 
 
 4/3/14
