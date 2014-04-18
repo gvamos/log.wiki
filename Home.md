@@ -15,6 +15,8 @@ Use new project -> Android project from existing code:  Point to cloned git repo
 This does not alter the repository content, but creates the concept of a new Eclipse android project 
 in the "Eclipse Workspace".  This was not obvious.
 
+Additionally, check Project->Properties->Android.  For some reason, the dependency on appcompat is broken.  Must be removed and added again.  This fixes a lot of problems.
+
 
 4/3/14
 
