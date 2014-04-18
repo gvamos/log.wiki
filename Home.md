@@ -10,7 +10,7 @@ Syntilla: 20 hours:  Tool chain integration eclipse/github
 * 4/09/14: 1 hour at home.  BluetoothETP works from BlueRaven.
 * 4/08/14: 3 hours at Syntilla.  First Android setup, start github.
 
-Scintilla: 9 hours: Communication message format studies.  Conclusion:  Turtle or JSON will work, What's easiest for mike to parse?
+Scintilla: 9 hours: Communication message format studies.  Conclusion:  Turtle or JSON will work, What's easiest for mike to parse?  JSON is easier for Android/External, Turtle is easier for archiving.
 
 * 4/05/14: 4 hours at home.  Research message formats (ttl, json, ini)
 * 4/06/14: 5 hours at home.  Looking for C libraries for turtle and rdf.  
@@ -18,7 +18,9 @@ Scintilla: 9 hours: Communication message format studies.  Conclusion:  Turtle o
 *          http://drobilla.net/software/serd/ (TURTLE)
 *          http://librdf.org/rasqal/  (TURTLE)
 *          http://www.digip.org/jansson/ (JSON)
-*          Prototyped python library to read messages and write code.  Conclusion:  Too complicated for now.
+*          Prototyped python library to read messages and write code.  
+
+Conclusion: Too few message types to support libraries or automation, but JSON in/Turtle out is easier for Android.
 
 
 
