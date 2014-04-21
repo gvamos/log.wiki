@@ -1,5 +1,11 @@
 Welcome to the log wiki!
 
+Syntilla: 10 hours
+
+* 4/18/14: 2 hours home: Figured out how to create new project->android->from sources...
+* 4/19/14: 3 hours home: Figured out how to remove and fork a github project
+* 4/20/14: 5 hours home: Created MIT licensed BlueAndruino project:  Action menu and android scanner
+
 Syntilla: 20 hours:  Tool chain integration eclipse/github
 
 * 4/17/14: 3 hours at home.  Borrowed windows machine.  Managed to port Bluetooth discovery program.  Senses bluetooth nodes in advertising mode, but that's all it does for now.
