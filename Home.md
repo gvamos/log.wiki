@@ -1,10 +1,15 @@
 Welcome to the log wiki!
 
-Syntilla: 10 hours
+Syntilla: 12 hours
 
 * 4/18/14: 2 hours home: Figured out how to create new project->android->from sources...
 * 4/19/14: 3 hours home: Figured out how to remove and fork a github project
-* 4/20/14: 5 hours home: Created MIT licensed BlueAndruino project:  Action menu and android scanner
+* 4/20/14: 7 hours home: Created MIT licensed BlueAndruino project:  Action menu and android scanner.  Retest cloning.
+
+Status:  
+BlueAndruino "white world" project created in github Palooka University.  This project contains no Syntilla specific code, so can be shown and get help from other people.
+
+BlueAndruino has a main menu and a "Scan" function that identifies nearby Bluetooth devices in discovery mode.
 
 Syntilla: 20 hours:  Tool chain integration eclipse/github
 
