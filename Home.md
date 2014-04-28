@@ -2,7 +2,7 @@ Welcome to the log wiki!
 
 16 hours.
 
-* 4/27/14: 4 hours at home.  Still no luck reproducing pro/micro, but partially working with Teensy 3.1
+* 4/27/14: 4 hours at home.  BT Blink control working with Teensy 3.1
 * 4/26/14: 2 hours at home.  Working BT with Arduino pro/micro, but cannot reproduce.
 * 4/24/14: 2 hours at home.  Found Arduino Due/Shield combination.  Ordered Friday.  
 * 4/24/14: 3 hours at home.  Installed Blueterm.  Tried to integrate Tablet with phone.
