@@ -1,5 +1,6 @@
 Activity log
 
+2 hours.
 
 * 4/28/24: 2 hours at home:  Arduino DUEs and Bluetooth low energy (BLE 2) Shields arrive.  
 
@@ -7,7 +8,6 @@ Status
 * Sample programs available at https://codebender.cc/example/ble_shield/SimpleControls
 * Arduino DUE is 3.3 volts.  Shields work with both 5 and 3.3 volts. 
 
-==================================
 ==================================
 
 16 hours.
