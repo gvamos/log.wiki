@@ -1,8 +1,8 @@
 Activity log
 
-10 hours.
+11 hours.
 
-* 5/02/14: 4 hours: Start working on Android BlueLink to communicate to Teensy.
+* 5/02/14: 5 hours: Start working on Android BlueLink to communicate to Teensy.
 * 5/01/14: 4 hours: BLE not on 2012 Nexus.  Get round trip to work on Teensy 3.1 with Blueterm
 * 4/28/14: 2 hours at home:  Arduino DUEs and Bluetooth low energy (BLE 2) Shields arrive. Assemble, test. 
 
