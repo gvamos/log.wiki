@@ -1,12 +1,16 @@
 Activity log
 
-2 hours.
+10 hours.
 
-* 4/28/24: 2 hours at home:  Arduino DUEs and Bluetooth low energy (BLE 2) Shields arrive.  
+* 5/02/14: 4 hours: Start working on Android BlueLink to communicate to Teensy.
+* 5/01/14: 4 hours: BLE not on 2012 Nexus.  Get round trip to work on Teensy 3.1 with Blueterm
+* 4/28/14: 2 hours at home:  Arduino DUEs and Bluetooth low energy (BLE 2) Shields arrive. Assemble, test. 
 
 Status 
 * Sample programs available at https://codebender.cc/example/ble_shield/SimpleControls
-* Arduino DUE is 3.3 volts.  Shields work with both 5 and 3.3 volts. 
+* Arduino DUE is 3.3 volts.  BLE Shields work with both 5 and 3.3 volts. 
+* Android 2012 does not have BLE hardware enabled.
+* Bluetooth works fully between Teensy 3.1 and Blueterm (On Android)
 
 ==================================
 
