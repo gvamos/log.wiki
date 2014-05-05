@@ -1,7 +1,7 @@
 Activity log
 
-21 hours.
-* 5/04/14: 5 hours: BlueLink.  Round trip communications (1 char) work, but no UI feedback yet.
+25 hours.
+* 5/04/14: 9 hours: BlueLink.  Round trip communications (1 char) work, but no UI feedback yet.
 * 5/03/14: 5 hours: BlueLink 
 * 5/02/14: 5 hours: Start working on Android BlueLink to communicate to Teensy.
 * 5/01/14: 4 hours: BLE not on 2012 Nexus.  Get round trip to work on Teensy 3.1 with Blueterm
