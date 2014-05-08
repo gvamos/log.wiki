@@ -1,5 +1,9 @@
 Activity log
 
+4 hours.
+
+* 5/04/07: 4 hours. BlueLink returns complete lines, but cannot display.  Votron displays correctly.
+
 25 hours.
 * 5/04/14: 9 hours: BlueLink.  Round trip communications (1 char) work, but no UI feedback yet.
 * 5/03/14: 5 hours: BlueLink 
