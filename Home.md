@@ -1,6 +1,14 @@
 Activity log
 
-4 hours.
+TODO:  Create new program combining Votron with BlueLink. 
+* Start with Android IntelliJ
+* Create control buttons from menu bar menu (Pairing, etc.)
+* Create TextView for log (LogView)
+* Make test button put message in LogView
+* Add Link class from BlueLink
+* Add key=value pairs to blink program
+
+4 hours
 
 * 5/04/07: 4 hours. BlueLink returns complete lines, but cannot display.  Votron displays correctly.
 
