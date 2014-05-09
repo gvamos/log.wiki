@@ -1,6 +1,7 @@
 Activity log
 
-TODO:  Create new program combining Votron with BlueLink. 
+TODO:  Create new program combining Votron with BlueLink. (This may be avoidable, if the widget capture problem can be fixed.  (Check if null pointer exception appears somewhere down in the trace.)
+
 * Start with Android IntelliJ
 * Create control buttons from menu bar menu (Pairing, etc.)
 * Create TextView for log (LogView)
