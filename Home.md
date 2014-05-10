@@ -9,8 +9,9 @@ TODO:  Create new program combining Votron with BlueLink. (This may be avoidable
 * Add Link class from BlueLink
 * Add key=value pairs to blink program
 
-4 hours
-
+12 hours
+* 5/10/10: 4 hours. Display works.  We have a demo.
+* 5/04/14: 4 hours. Struggling with display code.
 * 5/04/07: 4 hours. BlueLink returns complete lines, but cannot display.  Votron displays correctly.
 
 25 hours.
