@@ -12,6 +12,8 @@ Books
 * Rapid Prototyping with JS: Agile JavaScript Development: Start learning Backbone.js, 
 Node.js and MongoDB
  Backbone.js Testing
+
+
 Tools (always)
 * JQuery
 * QUnit
