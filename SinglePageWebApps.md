@@ -4,6 +4,7 @@ Overview
 
 TODO:
 * Videos for JQuery, QUnit, Backbone, "single page web apps"
+** It seems an anchor can refer to a javascript function instead of a regular URL.
 * Find out:  How are methods in "required" modules referred to?
 
 
