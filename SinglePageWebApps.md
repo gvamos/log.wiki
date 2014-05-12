@@ -2,11 +2,16 @@ Single Page Web apps
 
 Overview
 
+TODO:
+* Videos for JQuery, QUnit, Backbone, "single page web apps"
+
+
 Books
 * Single Page Web Applications: JavaScript end-to-end
 * Developing Backbone.js Applications
-* Rapid Prototyping with JS: Agile JavaScript Development: Start learning Backbone.js, Node.js and MongoDB
-
+* Rapid Prototyping with JS: Agile JavaScript Development: Start learning Backbone.js, 
+Node.js and MongoDB
+ Backbone.js Testing
 Tools (always)
 * JQuery
 * QUnit
