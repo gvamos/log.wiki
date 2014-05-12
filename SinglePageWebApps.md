@@ -1,0 +1,17 @@
+Single Page Web apps
+
+Overview
+
+Books
+* Single Page Web Applications: JavaScript end-to-end
+* Developing Backbone.js Applications
+
+Other
+
+Quotes:
+* Handlebars is a template framework, Backbone is a MVC framework.  Some projects use both.)
+
+CJ Practice:
+* Use require JS (http://requirejs.org/docs/api.html) to manage dependencies.  This is also used to contain the QUnit tests
+* Test framework QUnit acts as yet another anonymous function returned from REQUIRE.js, but it is the test function.  
+* QUnit refers to modules under test by name and argument has, such as DeveloperPortal({{container:view}})
