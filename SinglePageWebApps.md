@@ -4,6 +4,7 @@ Overview
 
 TODO:
 * Videos for JQuery, QUnit, Backbone, "single page web apps"
+* Find out:  How are methods in "required" modules referred to?
 
 
 Books
