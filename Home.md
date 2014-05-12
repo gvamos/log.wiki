@@ -1,13 +1,10 @@
 Activity log
 
-TODO:  Create new program combining Votron with BlueLink. (This may be avoidable, if the widget capture problem can be fixed.  (Check if null pointer exception appears somewhere down in the trace.)
 
-* Start with Android IntelliJ
-* Create control buttons from menu bar menu (Pairing, etc.)
-* Create TextView for log (LogView)
-* Make test button put message in LogView
-* Add Link class from BlueLink
-* Add key=value pairs to blink program
+
+TODO:  
+* Attribute roller and value editor
+
 
 12 hours
 * 5/10/10: 4 hours. Display works.  We have a demo.
