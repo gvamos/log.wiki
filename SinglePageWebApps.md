@@ -6,6 +6,15 @@ Books
 * Single Page Web Applications: JavaScript end-to-end
 * Developing Backbone.js Applications
 
+Tools (always)
+* JQuery
+* QUnit
+* Require.js
+
+Tools (sometimes)
+* Handlebars
+* Backbone
+
 Other
 
 Quotes:
