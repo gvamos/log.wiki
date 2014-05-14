@@ -11,19 +11,19 @@ TODO:
 ** (registers for pins, indirectly addressed?  maybe a union with struct?)
 ** use strtok s below
 * foo
-`
-#include <string.h>
 
-char sz[] = "Here; is some; sample;100;data;1.414;1020";
-void setup()
-{
-  char *p = sz;
-  char *str;
-  Serial.begin(9600);
-  while ((str = strtok_r(p, ";", &p)) != NULL) // delimiter is the semicolon
-    Serial.println(str);
-}
-`
+`#include <string.h>`
+
+`char sz[] = "Here; is some; sample;100;data;1.414;1020";`
+`void setup()`
+`{`
+  `char *p = sz;`
+  `char *str;`
+  `Serial.begin(9600);`
+  `while ((str = strtok_r(p, ";", &p)) != NULL) // delimiter is the semicolon`
+    `Serial.println(str);`
+`}`
+
 
 12 hours
 * 5/10/10: 4 hours. Display works.  We have a demo.
