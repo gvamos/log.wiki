@@ -5,6 +5,9 @@ https://github.com/gvamos/log/wiki/References
 
 TODO:  
 * Attribute roller and value editor
+* Change theme holo light to holo (default is dark)
+* check out slider gizmo
+* Add Arduino reglist device (registers for pins, indirectly addressed?  maybe a union with struct?)
 
 
 12 hours
