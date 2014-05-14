@@ -12,13 +12,10 @@ TODO:
 ** use strtok s below
 * foo
 
-#include <string.h>
-
 <pre>
+#include <string.h>
 char sz[] = "Here; is some; sample;100;data;1.414;1020";
-void setup()
-
-{
+void setup(){
   char *p = sz;
   char *str;
   Serial.begin(9600);
