@@ -9,8 +9,8 @@ TODO:
 * check out slider gizmo
 * Add Arduino reglist device 
 ** (registers for pins, indirectly addressed?  maybe a union with struct?)
-** use strtok s below
-* foo
+** use strtok s below:  can use multiple delimiters: ":\n"
+* use atoi(s) or strtol("FA", NULL, 16);
 
 <pre>
 #include <string.h>
