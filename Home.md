@@ -16,19 +16,16 @@ TODO:
 
 `char sz[] = "Here; is some; sample;100;data;1.414;1020";`
 `void setup()`
+
+<pre>
 `{`
-
   `char *p = sz;`
-
   `char *str;`
-
   `Serial.begin(9600);`
-
   `while ((str = strtok_r(p, ";", &p)) != NULL) // delimiter is the semicolon`
-
     `Serial.println(str);`
-
 `}`
+</pre>
 
 
 12 hours
