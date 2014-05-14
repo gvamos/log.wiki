@@ -20,3 +20,6 @@ CJ platform reporting:
 * Go to (advertiser?) company (1113122)
 * Run the report
 * Select report (platform report?)
+
+Magic Spells:
+git log --oneline
