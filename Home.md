@@ -24,11 +24,15 @@ void setup(){
 }
 </pre>
 
+12 hours
+* 5/17/14: 8 hours: Minimal register based ETP.  Minimal register based target.
+* 5/17/14: 4 hours: Trying to fix drop down menu
+
 
 12 hours
-* 5/10/10: 4 hours. Display works.  We have a demo.
-* 5/04/14: 4 hours. Struggling with display code.
-* 5/04/07: 4 hours. BlueLink returns complete lines, but cannot display.  Votron displays correctly.
+* 5/10/14: 4 hours. Display works.  We have a demo.
+* 5/08/14: 4 hours. Struggling with display code.
+* 5/07/04: 4 hours. BlueLink returns complete lines, but cannot display.  Votron displays correctly.
 
 25 hours.
 * 5/04/14: 9 hours: BlueLink.  Round trip communications (1 char) work, but no UI feedback yet.
