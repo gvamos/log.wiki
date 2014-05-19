@@ -25,7 +25,7 @@ void setup(){
 </pre>
 
 12 hours
-* 5/17/14: 8 hours: Minimal register based ETP.  Minimal register based target.
+* 5/18/14: 8 hours: Minimal register based ETP.  Minimal register based target.
 * 5/17/14: 4 hours: Trying to fix drop down menu
 
 
