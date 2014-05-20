@@ -23,3 +23,5 @@ CJ platform reporting:
 
 Magic Spells:
 git log --oneline
+
+On line voting: http://votecastomatic.com/
