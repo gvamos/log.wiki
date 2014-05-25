@@ -24,6 +24,12 @@ void setup(){
 }
 </pre>
 
+* 5/24/14: 2 hours: Look for minimal test script server hardware.
+* 5/23/14: 4 hours: Demonstrate BT connectivity and (incomplete) Teensy setup at Syntilla.  
+* 5/21/14: 2 hours: Get BT prototype hardware for Mike Fister from All Electronics
+
+==================================
+
 12 hours
 * 5/18/14: 8 hours: Minimal register based ETP.  Minimal register based target.
 * 5/17/14: 4 hours: Trying to fix drop down menu
