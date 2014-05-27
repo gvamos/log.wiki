@@ -1,5 +1,7 @@
 References
 
+For curiosities, see https://github.com/gvamos/log/wiki/Curiosities
+
 * Single page web apps
 * Android apps
 * CJ Apps
