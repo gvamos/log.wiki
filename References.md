@@ -24,6 +24,7 @@ CJ platform reporting:
 * Select report (platform report?)
 
 Magic Spells:
-git log --oneline
+* git log --oneline
+* What's my user agent? http://www.whatsmyuseragent.com/
 
 On line voting: http://votecastomatic.com/
