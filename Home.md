@@ -3,7 +3,7 @@ Activity log
 https://github.com/gvamos/log/wiki/References
 
 * 6/01/14: 6 hours: Demo test script http server app(tserv) operational.  (Scripts )
-*          Got ETP specs from Mike Fister for 
+*          Got ETP specs from Mike Fister 
 * 5/31/04: 6 hours: Do Node.js hello world projects for test script server. Node adequate to task.
 * 5/24/14: 2 hours: Look for minimal test script server configuration.  
 * 5/23/14: 4 hours: Demonstrate BT connectivity and (incomplete) Teensy setup at Syntilla.  
