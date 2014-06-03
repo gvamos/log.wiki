@@ -9,6 +9,8 @@ https://github.com/gvamos/log/wiki/References
 * 5/23/14: 4 hours: Demonstrate BT connectivity and (incomplete) Teensy setup at Syntilla.  
 * 5/21/14: 2 hours: Get BT prototype hardware for Mike Fister from All Electronics
 
+* Android:  add jackson-core-asl, jackson-mapper-asl
+
 ==================================
 
 TODO:  
