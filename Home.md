@@ -2,6 +2,14 @@ Activity log
 
 https://github.com/gvamos/log/wiki/References
 
+* 6/01/14: 6 hours: Demo test script http server app(tserv) operational.  (Scripts )
+*          Got ETP specs from Mike Fister for 
+* 5/31/04: 6 hours: Do Node.js hello world projects for test script server. Node adequate to task.
+* 5/24/14: 2 hours: Look for minimal test script server configuration.  
+* 5/23/14: 4 hours: Demonstrate BT connectivity and (incomplete) Teensy setup at Syntilla.  
+* 5/21/14: 2 hours: Get BT prototype hardware for Mike Fister from All Electronics
+
+==================================
 
 TODO:  
 * Attribute roller and value editor
@@ -25,11 +33,7 @@ void setup(){
 }
 </pre>
 
-* 5/24/14: 2 hours: Look for minimal test script server hardware.
-* 5/23/14: 4 hours: Demonstrate BT connectivity and (incomplete) Teensy setup at Syntilla.  
-* 5/21/14: 2 hours: Get BT prototype hardware for Mike Fister from All Electronics
 
-==================================
 
 12 hours
 * 5/18/14: 8 hours: Minimal register based ETP.  Minimal register based target.
