@@ -7,7 +7,7 @@ Here are the requirements for the small Android tool/project that I mentioned Fr
 
 Android App for Bluetooth development on the ARM side
 
-* Android side:
+Android side:
 * Text display and edit box for moving data (text, characters) to and from Android to my Bluetooth Dev board.
 * The Android app shall have the following:
 
