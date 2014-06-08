@@ -1,5 +1,30 @@
 Activity log
 
+
+6/01/14: Requirements:
+
+Here are the requirements for the small Android tool/project that I mentioned Friday:
+
+Android App for Bluetooth development on the ARM side
+
+·         Android side:
+
+o   Text display and edit box for moving data (text, characters) to and from Android to my Bluetooth Dev board.
+
+o   The Android app shall have the following:
+
+§  Connection controls:
+
+·         Connection
+
+·         Pairing
+
+·         If there is any data or status associated with these connections, it would be good to have a status display window.
+
+§  Text Receive Box – display freeform characters sent from my Dev board to the Android.  This should happen a character at a time, which is as I send a character, you should capture it and throw it on the display.
+
+§  Text Send Box – can be a simple edit box where characters can either be sent immediately (as they are being input from the screen keyboard) OR send after a CarriageReturn, whichever is easier.  I don’t care about formatting and cursor can wrap back to the beginning of the line and overwrite whatever is still there.
+
 https://github.com/gvamos/log/wiki/References
 
 * 6/01/14: 6 hours: Demo test script http server app(tserv) operational.  (Scripts )
