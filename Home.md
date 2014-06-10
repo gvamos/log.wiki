@@ -1,6 +1,14 @@
 Activity log
 
+* 06/05/14: 4 hours:  Install Java, Android ADT, Arduino, nodeJS
+* 06/08/14: 2 hours:  Teensy development works on Windows
+* 06:08/14: 6 hours, no charge: 
 
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++
 6/01/14: Requirements:
 
 Here are the requirements for the small Android tool/project that I mentioned Friday:
@@ -22,7 +30,7 @@ Android side:
 §  Text Send Box – can be a simple edit box where characters can either be sent immediately (as they are being input from the screen keyboard) OR send after a CarriageReturn, whichever is easier.  I don’t care about formatting and cursor can wrap back to the beginning of the line and overwrite whatever is still there.
 
 
-
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 
 https://github.com/gvamos/log/wiki/References
