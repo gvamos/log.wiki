@@ -3,7 +3,10 @@ Adventures in Ignorance
 
 6/12/14
 
-So how do we upgrade a Samsung Galaxy S Froyo 2.2 phone (Circa 2010?)
+Kies upgrade a Samsung Galaxy S Froyo 2.2 -> Gingerbread 2.3 phone (Circa 2010?)
+   - Actual model: [Samsung i897 Captivate]
+   - According to http://www.gsmarena.com/samsung_i897_captivate-3408.php, can upgrade to v2.3
+   - Battery compartment:  GI897 >AL<#1(V2) KnA08AW
 
 S: Use Samsung Kies at http://en.wikipedia.org/wiki/Samsung_Kies
 G: So what is that?
@@ -11,9 +14,18 @@ S: An upgrade tool.  Probably uses Windows.  Try it on the telecon machine.
 
 So I looked at the Samsung site.  They wanted 100MB of USB storage. WTF?  No USB master on this phone.  Otherwise, the procedure seems to be sort of like this:
 
-1. Install Kies on computer.
+0. Uninstall all Samsung software or drivers.
+1. Install Kies Mini on computer.  (Followed by auto-upgrade)
+2. Restart computer.
 2. Attach phone to computer
-3. Execute Kies "firmware upgrade"
+2. Wait for "installing device driver software" and "device ready to use".
+2. Unplug device from computer.
+2. Open Kies Mini.
+2. Connect device to computer using USB cable.
+2. Click on phone upgrade.
+3. Agree to everything.
+3. Press "upgrade"
+3. Wait for phone to reboot to Android idle screen before detaching phone.
 
 That should about do it. 
 
