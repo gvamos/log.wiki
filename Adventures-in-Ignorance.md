@@ -16,10 +16,10 @@ G: Need to try the following, and perhaps not even desirable.
 
 G: Other candidates:
   1. Meta Data for "com.google.android.gms.version" is descriptive, not prescriptive.
-     1.1  http://developer.android.com/google/play-services/setup.html recommends checking in onResume().
-     1.2 <uses-feature/> (Does not seem to have a handle).
-     1.3 <uses-configuration/> (Does not seem to have a handle)
-     1.4 <uses-library/> does not support "version", but may be worth trying.  
+  2. http://developer.android.com/google/play-services/setup.html recommends checking in onResume().
+  3. <uses-feature/> (Does not seem to have a handle).
+  4. <uses-configuration/> (Does not seem to have a handle)
+  5. <uses-library/> does not support "version", but may be worth trying.  
          com.google.android.gms.ads.identifier.AdvertisingIdClient
-     1.5 <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+  6. <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
 
