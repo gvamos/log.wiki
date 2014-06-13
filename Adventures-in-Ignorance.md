@@ -43,7 +43,9 @@ G: I tried this:
 
 S: Can we get the Play Store to enforce the correct level of GPS?
 G: Need to try the following, and perhaps not even desirable.
+<pre>
   1. <uses-library/> for com.google.android.gms.ads.identifier.AdvertisingIdClient required="true"
+</pre>
 
 G: Other candidates:
   1. Meta Data for "com.google.android.gms.version" is descriptive, not prescriptive.
