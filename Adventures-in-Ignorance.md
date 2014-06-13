@@ -32,7 +32,7 @@ So I looked at the Samsung site.  They wanted 100MB of USB storage. WTF?  No USB
 3. Press "upgrade"
 3. Wait for phone to reboot to Android idle screen before detaching phone.
 
-That should about do it. 
+That should do it, but it did not. I tried with Kies Mini, Kies Light, and Kies, on real (64 bit) windows, VMWare images of 32 bit windows, but nothing worked, nor did it fail on two machines exactly the same way.  The internet contains a lot of discussions on how to make it work, many solutions are proposed, and none seem to work reliably.
 
 ========================================================================================
 6/12/14
@@ -61,7 +61,7 @@ G: Other candidates:
          com.google.android.gms.ads.identifier.AdvertisingIdClient
   6. <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
 
-G: So here it is.
+I added "uses-library" for advertisingIdClient to the manifest.  Everything worked, except that the Google Play Store did not check the requirement.  I think it does check for hardware, but even with an obsolete "Google Play Services" on my tablet, the Play store allowed the download without indicating any potential problem.
 
 
 
