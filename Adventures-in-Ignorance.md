@@ -1,6 +1,11 @@
 Adventures in Ignorance
 
 
+6/13/14
+
+Continued: Kies upgrade a Samsung Galaxy S Froyo 2.2 -> Gingerbread 2.3 phone (Circa 2010?)
+
+
 6/12/14
 
 Kies upgrade a Samsung Galaxy S Froyo 2.2 -> Gingerbread 2.3 phone (Circa 2010?)
