@@ -1,11 +1,15 @@
 Activity log
 
-* 06/05/14: 4 hours: Install Java, Android ADT, Arduino, nodeJS
+* 06/15/14: 3 hours: web server (tserv) now works from command line
+* 06/14/14: 7 hours: replicate Arduino IDE state on Windows (Device driver issues)
+* 06/09/14: 2 hours: Data format discussions at Syntilla:  Agreed that CSV will be adequate for
+            near term requirements, as long as CSV is broken into sections. 
 * 06/08/14: 2 hours: Teensy development works on Windows
 * 06/08/14: 6 hours, no charge: Trying to remove malware from windows.  
             (Where Microsoft Anti Malware, AVG, and Lavasoft failed, Malwarebytes worked. Thanks to MF)
-* 06/09/14: 2 hours: Data format discussions at Syntilla:  Agreed that CSV will be adequate for
-            near term requirements, as long as CSV is broken into sections. 
+* 06/05/14: 4 hours: Install Java, Android ADT, Arduino, nodeJS
+
+
 
 
 
