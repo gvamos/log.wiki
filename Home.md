@@ -13,8 +13,8 @@ Activity log
 Requirement discussion with M. Fister, 6/16/14:
 - Add ability to load and play commands from spreadsheet.
 - Derived: Modify format:  Default separator to comma.
-- Derived: Ability to save command files as files on Android (csv's in command file directory)
-- Derived: Ability to capture command files from web sites (Maybe with version info)
+- Derived: Save command files as files on Android (csv's in command file directory)
+- Derived: Capture command files from web sites (Maybe with version info)
 - 
 
 Other cleanup:
