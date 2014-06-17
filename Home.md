@@ -1,5 +1,6 @@
 Activity log
 
+* 06/16/14: 1 hour.  Requirement discussion (phone) and capture with M. Fister. (Details below.)       
 * 06/15/14: 3 hours: web server (tserv) now works from command line
 * 06/14/14: 7 hours: replicate Arduino IDE state on Windows (Device driver issues)
 * 06/09/14: 2 hours: Data format discussions at Syntilla:  Agreed that CSV will be adequate for
@@ -8,6 +9,26 @@ Activity log
 * 06/08/14: 6 hours, no charge: Trying to remove malware from windows.  
             (Where Microsoft Anti Malware, AVG, and Lavasoft failed, Malwarebytes worked. Thanks to MF)
 * 06/05/14: 4 hours: Install Java, Android ADT, Arduino, nodeJS
+
+Requirement discussion with M. Fister, 6/16/14:
+- Add ability to load and play commands from spreadsheet.
+- Derived: Modify format:  Default separator to comma.
+- Derived: Ability to save command files as files on Android (csv's in command file directory)
+- Derived: Ability to capture command files from web sites (Maybe with version info)
+- 
+
+Other cleanup:
+- Change direct command format to key and value fields.  All else done by button.
+- Add history scrolling
+
+Prospective features:
+- Save previous BT target ID
+- Electronic data sheet (EDS)(command and argument formats and constraints)
+- Command roller (using EDS)
+- Session record management (Session record history file)
+
+Other TODO:  Election and Voter rollers for Votron, with added "ballot" activity 
+
 
 
 
