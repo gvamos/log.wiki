@@ -11,11 +11,11 @@ Activity log
 * 06/05/14: 4 hours: Install Java, Android ADT, Arduino, nodeJS
 
 Requirement discussion with M. Fister, 6/16/14:
-- Add ability to load and play commands from spreadsheet.
-- Derived: Modify format:  Default separator to comma.
-- Derived: Save command files as files on Android (csv's in command file directory)
+- Add ability to load and play commands from spreadsheet
+- Derived: Modify format:  Default separator to comma
+- Derived: Save csv command files in Android directory
 - Derived: Capture command files from web sites (Maybe with version info)
-- 
+
 
 Other cleanup:
 - Change direct command format to key and value fields.  All else done by button.
