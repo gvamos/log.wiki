@@ -1,6 +1,16 @@
 Adventures in Ignorance
 
 
+
+6/17/14
+Clean restart on IntelliJ:
+* Open unrelated project.
+* File->Invalidate caches
+* In project repository, do an mvn clean (but without install)
+* In IntelliJ, open project as new from POM.
+
+This should do a pretty good cleaning.
+
 6/13/14
 
 Continued: Kies upgrade a Samsung Galaxy S Froyo 2.2 -> Gingerbread 2.3 phone (Circa 2010?)
