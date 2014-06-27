@@ -1,6 +1,8 @@
 Adventures in Ignorance
 
-
+6/27/14
+Git games:
+* How to check if someone else broke you in rebase: (git stash, mci-notests, mci, -> git stash pop)
 
 6/17/14
 Clean restart on IntelliJ:
