@@ -1,5 +1,19 @@
 Adventures in Ignorance
 
+
+6/27/14
+
+Finding why some data is missing from a page.
+* Opened intranet for advertiser cjusa, clicked on "manage apps"
+* Activated chrome inspector with right click, Set breakpoint, reloaded page with right click.
+* Message traffic showed REST calls.  Pasted lister call (below) into browser:
+* "https://mn101.wl.cj.com:10543/intranet/advertiser/1113122/apps.json?date=1403894821645"
+* Noted JSON data missing "surferMatchingStrategy"
+* _Learned: apps.json returns list without our stuff!_
+* So where is apps.json controller/data generator?
+
+
+
 6/27/14
 Git games:
 * How to check if someone else broke you in rebase: (git stash, mci-notests, mci, -> git stash pop)
@@ -74,7 +88,6 @@ G: Other candidates:
   6. <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
 
 I added "uses-library" for advertisingIdClient to the manifest.  Everything worked, except that the Google Play Store did not check the requirement.  I think it does check for hardware, but even with an obsolete "Google Play Services" on my tablet, the Play store allowed the download without indicating any potential problem.
-
 
 
 
