@@ -12,7 +12,25 @@ Finding why some data is missing from a page.
 * _Learned: apps.json returns list without our stuff!_
 * So where is apps.json controller/data generator?
 
+This gets difficult.  Here are more facts:
+* "https://mn101.wl.cj.com:10543/intranet/getadvertiserdetail.do?cid=1113122" (App main page)
+* "https://mn101.wl.cj.com:10543/intranet/advertiser/1113122/apps.json?date=1403894821645" ???
 
+I tried to search:
+* Josh thinks it is a submodule of intranet that intranet_web depends on.  
+* Suggested search for the regular expression RequestMapping.*advertiser.*apps.  No luck.  Something is wrong with the search string.
+* Keiran pointed me to  cj/account/apps/AppTrackingConfigurationController.java:91 
+* The line is here!
+*    @RequestMapping(value = "/advertiser/{cid}/apps", method = RequestMethod.GET, headers = {"Accept=application/json"})
+* Josh had me restart the tracking internal api server, now it works.
+
+Lessons:
+* IntelliJ regexp search requires pushing regexp button!
+* To deploy "tracking internal api server", Taxi is not enough.
+** Log into Jenkins with Windows credentials
+** Go to list "all"
+** Search for tracking-internal-api-server
+** Build it with "parameters" of 101 
 
 6/27/14
 Git games:
@@ -88,7 +106,6 @@ G: Other candidates:
   6. <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
 
 I added "uses-library" for advertisingIdClient to the manifest.  Everything worked, except that the Google Play Store did not check the requirement.  I think it does check for hardware, but even with an obsolete "Google Play Services" on my tablet, the Play store allowed the download without indicating any potential problem.
-
 
 
 
