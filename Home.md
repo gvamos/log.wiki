@@ -6,10 +6,8 @@ Found:  How to check local address for billboard:
 
 * 06/29/14: 4 hours: Spinner link to web site works, needs further integration.  Url's need to be complete.
 * 06/28/14: 8 hours: Get spinner UI updated by web page call to test support site
-
 * 06/22/14: 8 hours: Persistent settings extracted to config page
 * 06/21/14: 4 hours: Start extracting configuration page for persistent settings
-
 * 06/16/14: 1 hour.  Requirement discussion (phone) and capture with M. Fister. (Details below.)       
 * 06/15/14: 3 hours: web server (tserv) now works from command line
 * 06/14/14: 7 hours: replicate Arduino IDE state on Windows (Device driver issues)
