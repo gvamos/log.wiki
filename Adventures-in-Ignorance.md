@@ -1,6 +1,21 @@
 Adventures in Ignorance
 
 
+7/03/14
+
+How to recover from a git derail.
+* git status 
+* git reflog // Get a list of short hashes to your actions
+* reset --hard 5ddcfd4 // Go back to past state
+* git status // Below I am not clear, but this is Josh's event sequence.
+* git branch
+* git checkout master
+* git reflog
+* git status
+* git log
+* git stash list
+* git pull --rebase
+
 6/27/14
 
 Finding why some data is missing from a page.
@@ -106,6 +121,5 @@ G: Other candidates:
   6. <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
 
 I added "uses-library" for advertisingIdClient to the manifest.  Everything worked, except that the Google Play Store did not check the requirement.  I think it does check for hardware, but even with an obsolete "Google Play Services" on my tablet, the Play store allowed the download without indicating any potential problem.
-
 
 
