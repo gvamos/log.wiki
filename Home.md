@@ -4,13 +4,14 @@ Found:  How to check local address for billboard:
 
 [[http://nodejs.org/api/os.html#os_os_networkinterfaces][Found:  How to check local address for billboard]]
 
-TODO:
+Todo:
 * Change Teensy separator from slash to comma
 * Add Teensy hz10.csv and hz1.csv
 * Add data directory to Github
 * Rehearse demo with demo script (On windows platform) 
 * Foo?
 
+Log:
 
 * 07/06/14: 8 hours: tserv serves scripts by URL.  ETP selects scripts for upload.
 * 07/05/14: 4 hours: Refactored tserv separating constants from config. Added config and logs to billboard
