@@ -5,13 +5,8 @@ Found:  How to check local address for billboard:
 [[http://nodejs.org/api/os.html#os_os_networkinterfaces][Found:  How to check local address for billboard]]
 
 
-TODO:
-* Add main (ETP) activity return to config activity
-* Add key/value command to main (ETP) activity
-* Integrate tserv URL configuration to config activity (Use preference)
-* Integrate tserv billboard to config activity (Build object from json)
-* Integrate script download spinner to config  activity
 
+* 07/06/14: 8 hours: tserv serves scripts by URL.  ETP selects scripts for upload.
 * 07/05/14: 4 hours: Refactored tserv separating constants from config. Added config and logs to billboard
 * 07/04/14: 4 hours: Added billboard to tserv
 * 06/29/14: 4 hours: Spinner link to web site works, needs further integration.  Url's need to be complete.
