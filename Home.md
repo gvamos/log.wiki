@@ -11,8 +11,12 @@ Todo:
 * Rehearse demo with demo script (On windows platform) 
 * Foo?
 
+CJ Events:
+* 07/09/14: Morning engineering discussion.  Tasked with scheduling robokata.  When asking for snap poll of most convenient time, Stu suggests releasing Android voting app for the vote.  This would add a critical path dependency.  I just replied the "votes are in" and we chose Tuesday and Thursday, 8:45AM.  
+
 Log:
 
+* 07/07/14: 3 hours: Rebuild on Windows and prepare demo
 * 07/06/14: 8 hours: tserv serves scripts by URL.  ETP selects scripts for upload.
 * 07/05/14: 4 hours: Refactored tserv separating constants from config. Added config and logs to billboard
 * 07/04/14: 4 hours: Added billboard to tserv
