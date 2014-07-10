@@ -4,12 +4,14 @@ Found:  How to check local address for billboard:
 
 [[http://nodejs.org/api/os.html#os_os_networkinterfaces][Found:  How to check local address for billboard]]
 
+* 07/09/14: 2 hours: Partial demo.  See below.
+
+Presentation  with M. Fister, 7/9/14:
+- Android build from windows failed web connectivity.  Seems like a tool chain issue.
+- Other comm capabilities demonstrated.
+
 Todo:
-* Change Teensy separator from slash to comma
-* Add Teensy hz10.csv and hz1.csv
-* Add data directory to Github
-* Rehearse demo with demo script (On windows platform) 
-* Foo?
+
 
 CJ Events:
 * 07/09/14: Morning engineering discussion.  Tasked with scheduling robokata.  When asking for snap poll of most convenient time, Stu suggests releasing Android voting app for the vote.  This would add a critical path dependency.  I just replied the "votes are in" and we chose Tuesday and Thursday, 8:45AM.  
