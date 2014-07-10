@@ -11,7 +11,12 @@ Presentation  with M. Fister, 7/9/14:
 - Other comm capabilities demonstrated.
 
 Todo:
-
+* Retest comm on linux to reestablish baseline.
+* Guarantee data model directory tree.
+* Test Server synch should synch to internal files.
+* Repackage command switches into flow layout.
+* Add script file spinner and test script runner as second line in below command switches.
+* Demonstrate separate tserv s
 
 CJ Events:
 * 07/09/14: Morning engineering discussion.  Tasked with scheduling robokata.  When asking for snap poll of most convenient time, Stu suggests releasing Android voting app for the vote.  This would add a critical path dependency.  I just replied the "votes are in" and we chose Tuesday and Thursday, 8:45AM.  
