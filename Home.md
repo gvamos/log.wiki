@@ -5,6 +5,9 @@ Found:  How to check local address for billboard:
 [[http://nodejs.org/api/os.html#os_os_networkinterfaces][Found:  How to check local address for billboard]]
 
 * 07/09/14: 2 hours: Partial demo.  See below.
+* 07/09/14: 2 hours: Partial demo.  See below.
+
+* 07/09/14: 2 hours: Partial demo.  See below.
 
 Presentation  with M. Fister, 7/9/14:
 - Android build from windows failed web connectivity.  Seems like a tool chain issue.
