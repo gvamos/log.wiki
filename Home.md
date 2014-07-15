@@ -4,9 +4,8 @@ Found:  How to check local address for billboard:
 
 [[http://nodejs.org/api/os.html#os_os_networkinterfaces][Found:  How to check local address for billboard]]
 
-* 07/09/14: 2 hours: Partial demo.  See below.
-* 07/09/14: 2 hours: Partial demo.  See below.
-
+* 07/13/14: 4 hours: Partial demo.  See below.
+* 07/12/14: 6 hours: Analyzing why web fetch failed at demo.  Rebuilding with new tool chain.
 * 07/09/14: 2 hours: Partial demo.  See below.
 
 Presentation  with M. Fister, 7/9/14:
