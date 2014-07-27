@@ -4,7 +4,23 @@ Found:  How to check local address for billboard:
 
 [[http://nodejs.org/api/os.html#os_os_networkinterfaces][Found:  How to check local address for billboard]]
 
+Target:  One button resynch for billboard and target.
+Targets: 
+* Replicate billboard state in file system
+* Capture billboard state on "Fetch billboard"
+* Add status display on top line, including "restore" button and selected script file roller.
+* Show file roller on main screen.  "Run script" should run script indicated in file roller.
+* Add meaningful error messages
+* Exec or Run Script should try to restore pairing and link to target if not already there. 
+
+
+Log
+
+* 07/26/14: 4 hours: Flow layout UI objects work.  ()
+* 07/20/14: 6 hours: User interface refactor: Add flow layout.  Coded, but crashes. 
+* 07/19/14: 4 hours: User interface state management: Make it easier to resume a session
 * 07/13/14: 4 hours: Partial demo.  See below.
+------------------------------------------------------
 * 07/12/14: 6 hours: Analyzing why web fetch failed at demo.  Rebuilding with new tool chain.
 * 07/09/14: 2 hours: Partial demo.  See below.
 
