@@ -14,8 +14,10 @@ Targets:
 * Exec or Run Script should try to restore pairing and link to target if not already there. 
 
 Details:
-* Gray out "Run Script" unless script is selected and link target is known.
-* Gray out "Sync" unless sync target is known.
+* Remove relink.  Old address should be assumed for Run Script unless altered.
+* Rename Sync to Server Sync
+* Convert script name display to roller.
+* Gray out "Server Sync" unless server is known.
 
 
 Log
