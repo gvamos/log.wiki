@@ -13,6 +13,10 @@ Targets:
 * Add meaningful error messages
 * Exec or Run Script should try to restore pairing and link to target if not already there. 
 
+Details:
+* Gray out "Run Script" unless script is selected and link target is known.
+* Gray out "Sync" unless sync target is known.
+
 
 Log
 
