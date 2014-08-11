@@ -21,6 +21,6 @@ In the article Rhys Soufan points out that there may be no equivalence between h
 
 That said, I need to look in the mirror.  Am I being unfair, even to those who advocate for unethical and harmful positions?  I still need to see myself clearly.
 
-Yes.  I do project my psychology to animals.  I am not even clear as to how wrong this is.
+Yes.  I do project my psychology to animals.  I am not even clear as to how wrong this is, or is there a better way to do this.  I know two ways to tell what's harmful to others:  If they inform me, or if I would feel harmed if the tables were turned.  This is not just for animals, but also for humans.  If I were offered the illusion of a full and happy life while being raised for meat, I would reject it, even if I cannot "prove" that I could tell the difference.  I project this to other sentient beings, as far as I estimate their sentience.  Even this I do with my imagination, and know of no other way.
 
   
