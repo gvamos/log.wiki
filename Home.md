@@ -22,6 +22,10 @@ Details:
 
 Log
 
+* 08/09/14: 4 hours: Added script viewer (partial editor functionality) and tested demo on Windows
+* 08/08/14: 6 hours: Fixed script player, added manual script load in place of automatic downloader.
+* 08/01/14: 4 hours (no charge) try to restore script play.  No luck.
+* 08/01/14: 6 hours: Moved config functionality to main page.  
 * 07/26/14: 4 hours: Flow layout UI objects work.  ()
 * 07/20/14: 6 hours: User interface refactor: Add flow layout.  Coded, but crashes. 
 * 07/19/14: 4 hours: User interface state management: Make it easier to resume a session
