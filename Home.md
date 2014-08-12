@@ -1,32 +1,17 @@
 Activity log
 
-Found:  How to check local address for billboard:
 
-[[http://nodejs.org/api/os.html#os_os_networkinterfaces][Found:  How to check local address for billboard]]
 
-Target:  One button resynch for billboard and target.
-Targets: 
-* Replicate billboard state in file system
-* Capture billboard state on "Fetch billboard"
-* Add status display on top line, including "restore" button and selected script file roller.
-* Show file roller on main screen.  "Run script" should run script indicated in file roller.
-* Add meaningful error messages
-* Exec or Run Script should try to restore pairing and link to target if not already there. 
-
-Details:
-* Remove relink.  Old address should be assumed for Run Script unless altered.
-* Rename Sync to Server Sync
-* Convert script name display to roller.
-* Gray out "Server Sync" unless server is known.
 
 
 Log
 
-* 08/09/14: 4 hours: Added script viewer (partial editor functionality) and tested demo on Windows
-* 08/08/14: 6 hours: Fixed script player, added manual script load in place of automatic downloader.
+* 08/11/14: 3 hours: Demo at Syntilla.  Requests:  Scripts in file system, Grid script display.
+* 08/10/14: 4 hours: Added script viewer (partial editor functionality) and tested demo on Windows
+* 08/09/14: 6 hours: Fixed script player, added manual script load in place of automatic downloader.
 * 08/01/14: 4 hours (no charge) try to restore script play.  No luck.
 * 08/01/14: 6 hours: Moved config functionality to main page.  
-* 07/26/14: 4 hours: Flow layout UI objects work.  ()
+* 07/26/14: 4 hours: Flow layout UI objects work.  
 * 07/20/14: 6 hours: User interface refactor: Add flow layout.  Coded, but crashes. 
 * 07/19/14: 4 hours: User interface state management: Make it easier to resume a session
 * 07/13/14: 4 hours: Partial demo.  See below.
