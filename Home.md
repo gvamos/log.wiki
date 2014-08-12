@@ -6,7 +6,7 @@ Activity log
 
 Log
 
-* 08/11/14: 3 hours: Demo at Syntilla.  Requests:  Scripts in file system, Grid script display.
+* 08/11/14: 3 hours: Demo at Syntilla.  Requests:  Scripts in file system ("external storage"), Grid script display.
 * 08/10/14: 4 hours: Added script viewer (partial editor functionality) and tested demo on Windows
 * 08/09/14: 6 hours: Fixed script player, added manual script load in place of automatic downloader.
 * 08/01/14: 4 hours (no charge) try to restore script play.  No luck.
