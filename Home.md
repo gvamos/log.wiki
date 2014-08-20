@@ -1,7 +1,10 @@
 Activity log
 
 
-
+Hawaii contacts
+* 8/19/14: Lifeguard: Tyson Piercesfift t.pierceswift@gmail.com
+* 8/17/14: Park ranger: Kaio: ckraven1075@gmail.com
+* 8/17/14: English tourists from Manchester: Adam burke and Kate Scott: kjscott22@me.com, 07921 140731 
 
 
 Log
