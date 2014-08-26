@@ -5,6 +5,7 @@ Adventures in Ignorance
 
 How to recover from a git derail.
 * git status 
+* git tag -a v1.2 -m 'version 1.2' 9fceb02
 * git reflog // Get a list of short hashes to your actions
 * reset --hard 5ddcfd4 // Go back to past state
 * git status // Below I am not clear, but this is Josh's event sequence.
