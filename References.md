@@ -30,8 +30,9 @@ Tools and Magic Spells:
 * How to find rest specs:  Look for "external-rest-spec" in module top, such as cj-track.  See /home/gvamos/workspace/git/cj-track/external-rest-spec/src/main/resources/com/cj/tracking/android/AppEventWithOnlyTotalAmount.spec.json
 
 Sean Shubin goodies:
-https://github.com/SeanShubin/up-to-date
-http://cjpad.cj.com/ApplicationContextSupport
-http://build118.wl.cj.com:8080/view/utility/job/cjo-metrics/
-https://twiki.cj.com/bin/view/_Technology/BranchBuilder
-http://cjpad.cj.com/wiring
+
+* https://github.com/SeanShubin/up-to-date
+* http://cjpad.cj.com/ApplicationContextSupport
+* http://build118.wl.cj.com:8080/view/utility/job/cjo-metrics/
+* https://twiki.cj.com/bin/view/_Technology/BranchBuilder
+* http://cjpad.cj.com/wiring
