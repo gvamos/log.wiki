@@ -7,6 +7,12 @@ Hawaii contacts
 * 8/17/14: English tourists from Manchester: Adam burke and Kate Scott: kjscott22@me.com, 07921 140731 
 
 
+Todo:
+* Remove "get" button
+* Tag "0.1"
+* Add Save to script viewer
+* Add explicit return from edit to main screen
+
 Log
 
 * 08/26/14: 2 hours: Code "View" and "Run" saved files selected by file roller
