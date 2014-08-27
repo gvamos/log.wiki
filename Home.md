@@ -9,6 +9,9 @@ Hawaii contacts
 
 Log
 
+* 08/26/14: 2 hours: Code "View" and "Run" saved files selected by file roller
+* 08/25/14: 3 hours: Create I/O logic for managing script files
+* 08/24/14: 3 hours: Demonstrate "Internal Storage" is actually "External Storage"
 * 08/11/14: 3 hours: Demo at Syntilla.  Requests:  Scripts in file system ("external storage"), Grid script display.
 * 08/10/14: 4 hours: Added script viewer (partial editor functionality) and tested demo on Windows
 * 08/09/14: 6 hours: Fixed script player, added manual script load in place of automatic downloader.
