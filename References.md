@@ -36,3 +36,23 @@ Sean Shubin goodies:
 * http://build118.wl.cj.com:8080/view/utility/job/cjo-metrics/
 * https://twiki.cj.com/bin/view/_Technology/BranchBuilder
 * http://cjpad.cj.com/wiring
+
+CJ Dental plan:
+
+Hi, George:
+ 
+Your wife left a voicemessage asking for information on the firm’s dental plan.
+ 
+The insurance is through CIGNA.  There are no personal ID cards – you need to provide your dentist with your name, Conversant’s name, and your SSN.
+ 
+It might help to have the Plan number for Conversant (3336248) when you speak with your dentist.
+ 
+Please let me know if you have further questions.
+ 
+Best,
+ 
+ 
+Felicia M. Elias, CEBS, CWWS
+Benefits Consultant – Human Resources
+Conversant Media, Inc.
+101 N Wacker Drive – Ste 2300
