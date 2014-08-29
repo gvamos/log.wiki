@@ -6,6 +6,8 @@ For curiosities, see https://github.com/gvamos/log/wiki/Curiosities
 * Android apps
 * CJ Apps
 
+CJ Utilities
+* Email: email.vclk.net
 
 CJ platform reporting:
 * Go to (advertiser in member)
