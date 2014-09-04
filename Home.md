@@ -15,7 +15,8 @@ Todo:
 
 Log
 
-* 08/31/14: 4 hours: Edit, save, and play scripts.
+* 08/31/14: 2 hours: UI cleanup, Windows test.
+* 08/30/14: 4 hours: Edit, save, and play scripts.
 * 08/26/14: 2 hours: Code "View" and "Run" saved files selected by file roller
 * 08/25/14: 3 hours: Create I/O logic for managing script files
 * 08/24/14: 3 hours: Demonstrate "Internal Storage" is actually "External Storage"
