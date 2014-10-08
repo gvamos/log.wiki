@@ -8,10 +8,15 @@ Hawaii contacts
 
 
 Todo:
-* Remove "get" button
-* Tag "0.1"
-* Add Save to script viewer
-* Add explicit return from edit to main screen
+* Add core logging:
+** log name field added to config
+** log manager is singleton class
+** disable action unless log name is known
+** Each text display should echo to log
+** Each connection and configuration action should echo to log
+** Each log write should flush 
+** Each log write preceded by a marker string
+
 
 Log
 
