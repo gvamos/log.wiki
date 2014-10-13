@@ -1,5 +1,12 @@
 Adventures in Ignorance
 
+10/13/14
+Arduino eclipse environment discoveries:
+* Make sure JAVA_HOME and PATH go to JDK7
+* Window preferences:  Make Eclipse point to hardware and library files in Arduino project
+* Turn on toolbar using Windows->toolbar
+
+This is still inadequate.  When I try to run the app, I get the message "Connecting to programmer: .avrdude: butterfly_recv(): programmer is not responding"
 
 7/03/14
 
