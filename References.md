@@ -8,6 +8,7 @@ For curiosities, see https://github.com/gvamos/log/wiki/Curiosities
 
 CJ Utilities
 * Email: email.vclk.net
+* Also: https://email.vclk.net/owa/
 
 CJ platform reporting:
 * Go to (advertiser in member)
