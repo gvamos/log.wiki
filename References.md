@@ -6,6 +6,10 @@ For curiosities, see https://github.com/gvamos/log/wiki/Curiosities
 * Android apps
 * CJ Apps
 
+Pages
+* [Santa Monica Museum of Art](http://smmoa.org) 
+
+
 CJ Utilities
 * Email: email.vclk.net
 * Also: https://email.vclk.net/owa/
