@@ -1,5 +1,15 @@
 Adventures in Ignorance
 
+11/03/14
+How to git revert a pushed change (As best as I can tell)
+* Get "master" to current "origin"
+* git log
+* Revert bad commit ("git revert 4f2d...ba")
+* commit -am ...
+* git status 
+* git log
+* git push
+
 10/13/14
 Arduino eclipse environment discoveries:
 * Make sure JAVA_HOME and PATH go to JDK7
