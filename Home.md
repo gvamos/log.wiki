@@ -6,16 +6,15 @@ Hawaii contacts
 * 8/17/14: Park ranger: Kaio: ckraven1075@gmail.com
 * 8/17/14: English tourists from Manchester: Adam burke and Kate Scott: kjscott22@me.com, 07921 140731 
 
+Black Monday
+* Beaglebone Black
+* Bluetooth radios (2)
+* Teensy 3.1 (2)
+* Some other Arm cards
+* Nexus 9???
+* Nexus phone?  (Check local cellphone guy)
+* Android watch???
 
-Todo:
-* Add core logging:
-** log name field added to config
-** log manager is singleton class
-** disable action unless log name is known
-** Each text display should echo to log
-** Each connection and configuration action should echo to log
-** Each log write should flush 
-** Each log write preceded by a marker string
 
 
 Log
