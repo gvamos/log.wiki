@@ -8,7 +8,7 @@ Hawaii contacts
 
 Black Monday
 * Beaglebone Black
-* Bluetooth radios (2)
+* Bluetooth radios (2) HC-05
 * Teensy 3.1 (2)
 * Some other Arm cards
 * Nexus 9???
