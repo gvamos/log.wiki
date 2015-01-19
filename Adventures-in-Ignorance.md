@@ -2,6 +2,7 @@ Adventures in Ignorance
 
 01/19/15
 How do set up C3PO connection pooler??????
+* http://www.javatips.net/blog/2013/12/c3p0-connection-pooling-example
 
 01/19/15
 Where is a good example of an Scala JDBC Dao????????
@@ -148,4 +149,3 @@ G: Other candidates:
   6. <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
 
 I added "uses-library" for advertisingIdClient to the manifest.  Everything worked, except that the Google Play Store did not check the requirement.  I think it does check for hardware, but even with an obsolete "Google Play Services" on my tablet, the Play store allowed the download without indicating any potential problem.
-
