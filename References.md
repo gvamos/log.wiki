@@ -38,6 +38,8 @@ Tools and Magic Spells:
 * What's my user agent? http://www.whatsmyuseragent.com/
 * How to find rest specs:  Look for "external-rest-spec" in module top, such as cj-track.  See /home/gvamos/workspace/git/cj-track/external-rest-spec/src/main/resources/com/cj/tracking/android/AppEventWithOnlyTotalAmount.spec.json
 
+Screen casts:  Screen castamatic
+
 Sean Shubin goodies:
 
 * https://github.com/SeanShubin/up-to-date
