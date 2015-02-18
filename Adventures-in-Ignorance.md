@@ -1,14 +1,24 @@
 Adventures in Ignorance
 
-01/19/15
-How do set up C3PO connection pooler??????
-* http://www.javatips.net/blog/2013/12/c3p0-connection-pooling-example
+2/18/15
+Http security
 
-01/19/15
-Where is a good example of an Scala JDBC Dao????????
+* Login posts userid and password (uname=foo, pw=bar)
+** Request URL:http://localhost:10180/member/foundation/memberlogin.do
+** Return header contains "AuthenticationToken:80601531-fde0-4a93-b169-e6e4f75e849f"
+* following requests;
+** Set-Cookie:AuthenticationToken=80601531-fde0-4a93-b169-e6e4f75e849f; path=/; expires=Thu, 19-Feb-2015 00:21:31 GMT
 
-01/19/15
-How do I squish commits????????
+Configuration:
+* Add to resin.busexp.template: <system-property mobilepositive.api.url="@@@security.apiserver.url@@@" />
+* Add to globals.101.json:
+    "mobilepositive":{
+    	"api":{
+    		"url":"http://mobilepositive.com/api",
+    		"key":"b045903671c1ca73b09762940ec806e4",
+    		"id":"e1b6e3a1401e198711577128770a255d"
+    	}    	
+  	},
 
 11/03/14
 How to git revert a pushed change (As best as I can tell)
