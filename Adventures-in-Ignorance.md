@@ -10,14 +10,12 @@ Http security
 ** Set-Cookie:AuthenticationToken=80601531-fde0-4a93-b169-e6e4f75e849f; path=/; expires=Thu, 19-Feb-2015 00:21:31 GMT
 
 Configuration:
-* Add to resin.busexp.template: <system-property mobilepositive.api.url="@@@security.apiserver.url@@@" />
+* Add to resin.busexp.template: <system-property security.api.url="@@@security.api.url@@@" />
 * Add to globals.101.json:
 
-    "mobilepositive":{
+    "apisecurity":{
     	"api":{
-    		"url":"http://mobilepositive.com/api",
-    		"key":"b045903671c1ca73b09762940ec806e4",
-    		"id":"e1b6e3a1401e198711577128770a255d"
+    		"url":"http://mn101.wl.cj.com:10120/api/security",
     	}    	
   	},
 
