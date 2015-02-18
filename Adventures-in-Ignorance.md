@@ -12,6 +12,7 @@ Http security
 Configuration:
 * Add to resin.busexp.template: <system-property mobilepositive.api.url="@@@security.apiserver.url@@@" />
 * Add to globals.101.json:
+
     "mobilepositive":{
     	"api":{
     		"url":"http://mobilepositive.com/api",
