@@ -1,5 +1,11 @@
 Adventures in Ignorance
 
+2/23/15
+Scala test framework setup:
+
+Scalafun with Mockito
+
+
 2/18/15
 Http security
 
