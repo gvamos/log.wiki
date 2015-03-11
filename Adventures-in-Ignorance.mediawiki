@@ -8,15 +8,21 @@ Scalafun with Mockito
 ---------------------------------
 3/11/15
 Require.js
-https://www.youtube.com/watch?v=vWGuaZOTR4U
+* [https://www.youtube.com/watch?v=vWGuaZOTR4U]
+* [https://www.youtube.com/watch?v=eRqsZqLyYaU]
+* [https://www.youtube.com/watch?v=_n4-zAhaHSM] Script conversion to AMD format
 ---------------------------------
 Basics
 * define([dependencies?],factory);
-* use rjs  optimization to put identifiers into defines.
-* what does require(...) do? (cause a load?? may not be needed.)
+* use rjs  optimization to put identifiers into defines. (r.js.optimizer)
+* what does require(...) do? (load and wait until loaded.)
+* something (index.html?) has to load <scripts data-main="js/config.js src="js/vendor/require.js"></script>
 
 Configuration:
-* baseUrl tells RequireJS where to find your modules
+* baseUrl tells RequireJS where to find your modules (where paths are evaluated from)
+* config file: requirejs.config({ baseUrl: './assets/js' });
+* backbone and underscore may need to be shimmed (backbone needs underscore)
+* may be possible to take legacy js and add it to requresJs.config paths (may need shims)
 
 
 
