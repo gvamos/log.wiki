@@ -8,7 +8,7 @@ Scalafun with Mockito
 ---------------------------------
 3/11/15
 Require.js
-"https://www.youtube.com/watch?v=vWGuaZOTR4U"
+https://www.youtube.com/watch?v=vWGuaZOTR4U
 ---------------------------------
 Basics
 * define([dependencies?],factory);
