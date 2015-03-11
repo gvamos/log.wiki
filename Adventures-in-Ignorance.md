@@ -8,7 +8,18 @@ Scalafun with Mockito
 ---------------------------------
 3/11/15
 Require.js
+"https://www.youtube.com/watch?v=vWGuaZOTR4U"
 ---------------------------------
+Basics
+* define([dependencies?],factory);
+* use rjs  optimization to put identifiers into defines.
+* what does require(...) do? (cause a load?? may not be needed.)
+
+Configuration:
+* baseUrl tells RequireJS where to find your modules
+
+
+
 
 
 ----------------------------
