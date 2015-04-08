@@ -7,6 +7,7 @@ Agenda:
 
 4/8/15
 * Gradle video
+* * [https://www.youtube.com/watch?v=OFUEb7pLLXw]
 * Robolectric video
 * Prescription
 
@@ -18,7 +19,6 @@ Todo:
 * Get Android TDD restarted 
 * * [https://www.youtube.com/watch?v=z47B1nhC3K0]
 * * [https://www.youtube.com/watch?v=L-k6dpfXqBY]
-
 
 
 
