@@ -7,7 +7,8 @@ Agenda:
 
 4/8/15
 * Gradle video
-* * [https://www.youtube.com/watch?v=OFUEb7pLLXw]
+* * Gradle: [https://www.youtube.com/watch?v=OFUEb7pLLXw]
+* * Gradle/Android: [https://www.youtube.com/watch?v=0bhbQdZLpIE]
 * Robolectric video
 * Prescription
 
