@@ -1,9 +1,15 @@
 Reboot log
 
 Agenda:
-* CJ forms
+* (done) CJ forms
 * EDD
 * Android
+
+4/8/15
+* Gradle video
+* Robolectric video
+* Prescription
+
 
 4/3/15
 Todo:
