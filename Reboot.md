@@ -5,6 +5,8 @@ Agenda:
 * EDD
 * Android
 
+android update sdk --no-ui --filter extra-android-m2repository,extra-android-support,extra-google-google_play_services,extra-google-m2repository   
+
 5/9/15
 Robolectric adventures: Current version is 3.0RC2.  Not yet on 3.0.
 Adventures:
