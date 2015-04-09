@@ -8,8 +8,11 @@ Agenda:
 5/9/15
 Robolectric adventures: Current version is 3.0RC2.  Not yet on 3.0.
 Adventures:
-* Downloaded robolectric example.  Fails because ANDROID_HOME is not right.  Need to point to SDK.
-* Combined download of IDE and SDK does not work for 1.2Beta2.  Needs separate SDK download.
+* Downloaded robolectric example fails. ANDROID_HOME Need to point to SDK.
+* Combined download of IDE and SDK unavailable for 1.2B2.
+* Downloaded separate SDK.  Still: Not finding android-22 in android-sdk-linux.
+* Problem known in stackoverflow, but blamed on android-studio.
+* To try: [https://github.com/kvandermast/my-robolectric-app]
 
 
 
