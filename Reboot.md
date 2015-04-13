@@ -13,6 +13,7 @@ TODO
 * Start DeviceLink
 * Prototype CommandManager
 * Printer cartridges (Burbank Blvd to Victory LT)
+* Tanuye & Nila Burton
 * Call Steve Lurya
 
 
