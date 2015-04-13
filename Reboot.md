@@ -5,7 +5,18 @@ Agenda:
 * EDD
 * Android
 
-android update sdk --no-ui --filter extra-android-m2repository,extra-android-support,extra-google-google_play_services,extra-google-m2repository   
+5/13/15
+
+TODO
+
+* Create SentiNet on github
+* Start DeviceLink
+* Prototype CommandManager
+* Printer cartridges
+* Call Steve Lurya
+
+
+  
 
 5/9/15
 Robolectric adventures: Current version is 3.0RC2.  Not yet on 3.0.
@@ -16,7 +27,7 @@ Adventures:
 * Problem known in stackoverflow, but blamed on android-studio.
 * To try: [https://github.com/kvandermast/my-robolectric-app]
 
-
+android update sdk --no-ui --filter extra-android-m2repository,extra-android-support,extra-google-google_play_services,extra-google-m2repository 
 
 * https://www.bignerdranch.com/blog/all-in-together-android-studio-gradle-and-robolectric/
 * http://blog.blundell-apps.com/android-gradle-app-with-robolectric-junit-tests/
