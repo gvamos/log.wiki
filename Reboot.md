@@ -9,6 +9,7 @@ Agenda:
 
 TODO:
 
+* (Done) Demonstrate unit test suite
 * (Done) Create SentiNet on github
 * (Done) Start DeviceLink
 * (Done) Start CommandManager
