@@ -13,7 +13,7 @@ TODO
 * Start DeviceLink
 * Prototype CommandManager
 * Printer cartridges (Burbank Blvd to Victory LT)
-* Tanuye & Nila Burton
+* Tanuye & Nila Berton (818) 995-4840 
 * Call Steve Lurya
 
 
