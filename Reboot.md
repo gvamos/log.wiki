@@ -7,11 +7,11 @@ Agenda:
 
 5/13/15
 
-TODO
+TODO:
 
-* Create SentiNet on github
-* Start DeviceLink
-* Prototype CommandManager
+* (Done) Create SentiNet on github
+* (Done) Start DeviceLink
+* (Done) Start CommandManager
 * Printer cartridges (Burbank Blvd to Victory LT)
 * Tanuye & Nila Berton (818) 995-4840 
 * Call Steve Lurya
