@@ -12,7 +12,7 @@ TODO
 * Create SentiNet on github
 * Start DeviceLink
 * Prototype CommandManager
-* Printer cartridges
+* Printer cartridges (Burbank Blvd to Victory LT)
 * Call Steve Lurya
 
 
