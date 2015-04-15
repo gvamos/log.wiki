@@ -5,20 +5,29 @@ Agenda:
 * EDD
 * Android
 
+5/15/15
+todo:
+
+* EDD
+* Android background tasks
+
+5/14/15
+Todo:
+
+* (Done) Nila Berton (818) 995-4840 
+* (Done) Call Steve Lurya  
+* (Done) DeviceLink: Test buttons, status, output, and command windows
+
 5/13/15
 
-TODO:
+Todo:
 
 * (Done) Demonstrate unit test suite
 * (Done) Create SentiNet on github
 * (Done) Start DeviceLink
 * (Done) Start CommandManager
-* Printer cartridges (Burbank Blvd to Victory LT)
-* Tanuye & Nila Berton (818) 995-4840 
-* Call Steve Lurya
+* (Done) Printer cartridges (Burbank Blvd to Victory LT)
 
-
-  
 
 5/9/15
 Robolectric adventures: Current version is 3.0RC2.  Not yet on 3.0.
