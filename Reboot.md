@@ -1,9 +1,9 @@
 Reboot log
 
 Agenda:
-* (done) CJ forms
 * EDD
 * Android
+* SentiNet
 
 5/17/15
 todo:
@@ -16,6 +16,7 @@ todo:
 DeviceLink:
 
 * BT simulator (connect, register map, read register, write register)
+* TTL file for SentiNet
 
 5/16/15
 todo:
