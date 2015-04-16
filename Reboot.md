@@ -5,11 +5,21 @@ Agenda:
 * EDD
 * Android
 
-5/15/15
+5/16/15
 todo:
 
-* EDD
-* Android background tasks
+* Berries (Ralphs)
+* Reschedule Brian
+* CJ Settlement (Cindy Aikins: 312-477-5427)
+
+DeviceLink:
+
+* Grind Android asynch software
+* BT simulator
+
+5/15/15
+Todo:
+* (Done) Asynch UI thread
 
 5/14/15
 Todo:
