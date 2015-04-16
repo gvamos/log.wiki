@@ -11,7 +11,7 @@ todo:
 * (Done) Berries (Ralphs)
 * (Done) Dennis Cheung email
 * (Done) Reschedule Brian
-* CJ Settlement (Cindy Aikins: 312-477-5427)
+* (Done) CJ Settlement (Cindy Aikins: 312-477-5427)
 
 DeviceLink:
 
