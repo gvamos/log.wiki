@@ -5,6 +5,18 @@ Agenda:
 * EDD
 * Android
 
+5/17/15
+todo:
+
+* Call Mark Furrer about how Wells Fargo check to be made out
+* Request Wells Fargo check
+* Check CJ settlement
+
+
+DeviceLink:
+
+* BT simulator (connect, register map, read register, write register)
+
 5/16/15
 todo:
 
@@ -15,7 +27,7 @@ todo:
 
 DeviceLink:
 
-* Grind Android asynch software
+* (Done) Grind Android asynch software
 * BT simulator
 
 5/15/15
