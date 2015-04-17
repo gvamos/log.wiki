@@ -8,9 +8,11 @@ Agenda:
 5/17/15
 todo:
 
+* (Done) Neila Berton appointment (Tuesday 9:00AM)
+* (Done) Check CJ settlement
 * Call Mark Furrer about how Wells Fargo check to be made out
 * Request Wells Fargo check
-* Check CJ settlement
+
 
 
 DeviceLink:
