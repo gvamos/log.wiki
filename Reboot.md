@@ -14,6 +14,7 @@ todo:
 * Call Mike Larue (Design review, Gil Cohen)
 
 DeviceLink:
+* (Done) File IO fix
 * BT linkup
 
 5/17/15
