@@ -7,7 +7,7 @@ Agenda:
 
 5/20/15
 todo:
-* Los Gatos travel dates
+* Los Gatos travel dates Between 5 - 16
 * Mail, Water
 * Docker
 * Call Mike Larue (Design review, Gil Cohen)
