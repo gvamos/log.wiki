@@ -8,7 +8,8 @@ Agenda:
 5/20/15
 todo:
 * Los Gatos travel dates Between 5 - 16
-* Mail, Water
+* (Done) Mail, Water
+* (Done) Dr. Tanuye (Wed. 5/27/15 9:30AM)
 * Docker
 * Call Mike Larue (Design review, Gil Cohen)
 
