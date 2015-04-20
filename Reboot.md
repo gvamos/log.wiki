@@ -5,6 +5,16 @@ Agenda:
 * Android
 * SentiNet
 
+5/20/15
+todo:
+* Los Gatos travel dates
+* Mail, Water
+* Docker
+* Call Mike Larue (Design review, Gil Cohen)
+
+DeviceLink:
+* BT linkup
+
 5/17/15
 todo:
 
