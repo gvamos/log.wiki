@@ -7,15 +7,15 @@ Agenda:
 
 5/20/15
 todo:
-* Los Gatos travel dates Between 5 - 16
+* (Done) Los Gatos travel dates Between 5 - 16 (5/6/7)
 * (Done) Mail, Water
 * (Done) Dr. Tanuye (Wed. 5/27/15 9:30AM)
 * Docker
-* Call Mike Larue (Design review, Gil Cohen)
+* (Done) Call Mike Larue (Design review, Gil Cohen)
 
 DeviceLink:
 * (Done) File IO fix
-* BT linkup
+* BT linkup (Makes sure BT device is plugged in)
 
 5/17/15
 todo:
