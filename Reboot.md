@@ -5,6 +5,10 @@ Agenda:
 * Android
 * SentiNet
 
+5/21/15
+* (Done) Neila Berton.
+* (Done) Astronomy  book
+
 5/20/15
 todo:
 * (Done) Los Gatos travel dates Between 5 - 16 (5/6/7)
