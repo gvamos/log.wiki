@@ -6,8 +6,13 @@ Agenda:
 * SentiNet
 
 5/21/15
+todo:
 * (Done) Neila Berton.
 * (Done) Astronomy  book
+DeviceLink:
+* "java.lang.RuntimeException: Error receiving broadcast Intent { act=android.bluetooth.adapter.action.DISCOVERY_STARTED"
+
+
 
 5/20/15
 todo:
