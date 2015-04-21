@@ -10,6 +10,7 @@ todo:
 * (Done) Los Gatos travel dates Between 5 - 16 (5/6/7)
 * (Done) Mail, Water
 * (Done) Dr. Tanuye (Wed. 5/27/15 9:30AM)
+* (Done) Visit mom
 * Docker
 * (Done) Call Mike Larue (Design review, Gil Cohen)
 
