@@ -10,9 +10,11 @@ todo:
 * (Done) Neila Berton.
 * (Done) Astronomy  book
 DeviceLink:
+* (Done) Identify device:  (HC-07 20:13:07:02:20:77)
 * "java.lang.RuntimeException: Error receiving broadcast Intent { act=android.bluetooth.adapter.action.DISCOVERY_STARTED"
 
-
+Example (bluetoothviewer)
+* Scan for devices:  Shows which devices are still available.
 
 5/20/15
 todo:
