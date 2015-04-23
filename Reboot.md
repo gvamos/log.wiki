@@ -5,6 +5,12 @@ Agenda:
 * Android
 * SentiNet
 
+5/23/15
+
+
+DeviceLink
+* (Done) Rebuild "BlueLink" base from BluetoothChat
+
 5/21/15
 todo:
 * (Done) Neila Berton.
