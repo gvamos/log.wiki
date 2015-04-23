@@ -2,14 +2,15 @@ Reboot log
 
 Agenda:
 * EDD
-* Android
-* SentiNet
 
 5/23/15
 
-
 DeviceLink
 * (Done) Rebuild "BlueLink" base from BluetoothChat
+* Why does BT viewer work but TB chat not work?
+* How does BT out work?
+* How does BT in work?
+* How is main screen partitioned?
 
 5/21/15
 todo:
