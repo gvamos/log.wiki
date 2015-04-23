@@ -8,8 +8,8 @@ Agenda:
 DeviceLink
 * (Done) Rebuild "BlueLink" base from BluetoothChat
 * Why does BT viewer work but TB chat not work?
-* How does BT out work?
-* How does BT in work?
+* (Done) How does BT out work? Send button writes to output stream.  No thread.
+* (Done) How does BT in work? Thread loops on inputStream.read(buffer), sends to output using "Handler"
 * How is main screen partitioned?
 
 5/21/15
