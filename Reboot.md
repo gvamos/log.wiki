@@ -1,7 +1,12 @@
 Reboot log
 
-Agenda:
-* EDD
+6/27/15
+todo:
+* (Done) submit 401K
+* (Done) review EDD
+
+DeviceLink
+* File list
 
 5/23/15
 
