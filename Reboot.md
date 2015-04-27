@@ -6,7 +6,7 @@ todo:
 * (Done) review EDD
 
 DeviceLink
-* app initializer
+* app initializer ("config.guaranteeAppInit()")
 * File list
 
 5/23/15
