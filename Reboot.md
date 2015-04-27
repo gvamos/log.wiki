@@ -6,6 +6,7 @@ todo:
 * (Done) review EDD
 
 DeviceLink
+* app initializer
 * File list
 
 5/23/15
