@@ -1,5 +1,8 @@
 Reboot log
 
+5/1/15
+* (Done) DeviceLink views and plays scripts to Teensy
+
 4/27/15
 todo:
 * (Done) submit 401K
@@ -9,7 +12,7 @@ DeviceLink
 * app initializer ("config.guaranteeAppInit()")
 * File list
 
-5/23/15
+4/23/15
 
 DeviceLink
 * (Done) Rebuild "BlueLink" base from BluetoothChat
