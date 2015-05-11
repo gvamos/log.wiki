@@ -1,5 +1,9 @@
 Reboot log
 
+5/11/15
+todo
+* DeviceLink dismiss script view window, larger buttons
+
 5/1/15
 * (Done) DeviceLink views and plays scripts to Teensy
 
