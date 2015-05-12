@@ -1,8 +1,18 @@
 Reboot log
 
+5/12/15
+todo:
+* (done) Retest BT
+* Rebuild Euler 1-3
+* Research ClioPatria entailment
+* Discuss insurance with Sherrie
+* check udacity (full stack developer)
+* (done) Pineapple
+* kitchen
+
 5/11/15
 todo
-* DeviceLink dismiss script view window, larger buttons
+* DeviceLink dismiss script view window
 
 5/1/15
 * (Done) DeviceLink views and plays scripts to Teensy
