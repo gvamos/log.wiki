@@ -1,5 +1,11 @@
 Reboot log
 
+5/13/15
+todo:
+* (done) Euler 4-10
+* (done) prescriptions
+* ClioPatria entailment
+
 5/12/15
 todo:
 * (done) Retest BT
