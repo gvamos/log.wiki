@@ -2,7 +2,7 @@ Reboot log
 
 5/13/15
 todo:
-* (done) Euler 4-10
+* (done) Euler 4-10: Problem 11 not working: Largest product in a grid
 * (done) prescriptions
 * ClioPatria entailment
 
