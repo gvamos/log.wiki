@@ -4,7 +4,7 @@ Reboot log
 todo:
 * (done) Euler 4-10: Problem 11 not working: Largest product in a grid
 * (done) prescriptions
-* ClioPatria entailment
+* ClioPatria entailment: "cliopatria entailment" search found "henry.pl".  Investigate this.
 
 5/12/15
 todo:
