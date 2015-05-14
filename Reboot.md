@@ -1,9 +1,19 @@
 Reboot log
 
+5/14/15
+todo:
+* ClioPatria entailment: "cliopatria entailment" search found "henry.pl".  Investigate this.
+* Collect reference applications
+
+Notes:
+* Some poorly documented apps are out there
+
+
 5/13/15
 todo:
 * (done) Euler 4-10: Problem 11 not working: Largest product in a grid
 * (done) prescriptions
+* (done) Call Syntilla about demo (May be scheduled for late May)
 * ClioPatria entailment: "cliopatria entailment" search found "henry.pl".  Investigate this.
 
 5/12/15
