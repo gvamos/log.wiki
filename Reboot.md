@@ -1,5 +1,18 @@
 Reboot log
 
+5/21/15
+
+todo:
+* (done) Find rule (SWRL) reference in fuseki
+* (done) Replace ClioPatria by fuseki 2.0
+* (done) load CDMS data
+* (done) demonstrate fuseki query works
+
+"http://csarven.ca/how-to-create-a-linked-data-site"
+"http://stackoverflow.com/questions/30217704/how-to-define-very-simple-own-rule-in-fuseki-step-by-step"
+
+
+
 5/14/15
 todo:
 * ClioPatria entailment: "cliopatria entailment" search found "henry.pl".  Investigate this.
