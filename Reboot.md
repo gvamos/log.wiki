@@ -1,7 +1,9 @@
 Reboot log
 
 5/22/15
-
+* (done) Get fuseki working with "--config=config1.ttl"
+* (done) Add HMO rule to swrl rules
+* (done) check operations:  Problem discovered:  Rule saves result (not backward chaining)
 
 5/21/15
 * (done) replace ClioPatria with Jena/Fuseki
