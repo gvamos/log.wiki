@@ -1,21 +1,18 @@
 Reboot log
 
+5/22/15
+
+
 5/21/15
-
-todo:
-* (done) Find rule (SWRL) reference in fuseki
-* (done) Replace ClioPatria by fuseki 2.0
-* (done) load CDMS data
-* (done) demonstrate fuseki query works
-
-"http://csarven.ca/how-to-create-a-linked-data-site"
-"http://stackoverflow.com/questions/30217704/how-to-define-very-simple-own-rule-in-fuseki-step-by-step"
+* (done) replace ClioPatria with Jena/Fuseki
 
 
 
 5/14/15
 todo:
-* ClioPatria entailment: "cliopatria entailment" search found "henry.pl".  Investigate this.
+* (done) Install eclipse PDT for prolog
+* (done) Add module experiment/inferator to Pirates (Test with "chksum(X,4,5)")
+* (done) ClioPatria entailment: "cliopatria entailment" search found henry, p2r.  Get them.
 * Collect reference applications
 
 Notes:
