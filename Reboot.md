@@ -1,5 +1,14 @@
 Reboot log
 
+6/1/15
+
+* (done) Start study/reboot library
+* (done) Check assert(bool,msg) in python
+* (done) Binary tree sort demo (bsort.py)
+
+5/23/15
+* (done) Backward chaining rule works
+
 5/22/15
 * (done) Get fuseki working with "--config=config1.ttl"
 * (done) Add HMO rule to swrl rules
@@ -7,8 +16,6 @@ Reboot log
 
 5/21/15
 * (done) replace ClioPatria with Jena/Fuseki
-
-
 
 5/14/15
 todo:
@@ -169,7 +176,6 @@ Todo:
 * Get Android TDD restarted 
 * * [https://www.youtube.com/watch?v=z47B1nhC3K0]
 * * [https://www.youtube.com/watch?v=L-k6dpfXqBY]
-
 
 
 
