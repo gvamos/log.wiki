@@ -6,6 +6,7 @@ Reboot log
 * (done) Check assert(bool,msg) in python
 * (done) Binary tree sort demo (bsort.py)
 * (done) Quick sort (qsort.py)
+* (done) Primes (primes.py)
 
 5/23/15
 * (done) Backward chaining rule works
