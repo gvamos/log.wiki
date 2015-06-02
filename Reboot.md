@@ -1,5 +1,12 @@
 Reboot log
 
+6/2/15
+* (done) Nila
+* (done) Bubble sort
+* (done) Two highest list members: 2 pass bubble sort (low to high)
+* (done) List ops
+* (done) Binary search
+
 6/1/15
 
 * (done) Start study/reboot library
