@@ -6,6 +6,7 @@ Reboot log
 * (done) Two highest list members: 2 pass bubble sort (low to high)
 * (done) List ops
 * (done) Binary search
+* (done) Work history matrix
 
 6/1/15
 
