@@ -1,7 +1,8 @@
 Reboot log
 
 6/3/15
-* Node hello world (DX)
+* (done) Node hello world
+* Design minimal data exchange
 
 6/2/15
 * (done) Nila
