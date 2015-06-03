@@ -1,5 +1,8 @@
 Reboot log
 
+6/3/15
+* Node hello world (DX)
+
 6/2/15
 * (done) Nila
 * (done) Bubble sort
