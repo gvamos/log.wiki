@@ -1,5 +1,10 @@
 Reboot log
 
+6/8/15
+* Clean up reboot refs
+* 8Queens
+* 8Puzzle
+
 6/3/15
 * (done) Node hello world
 * Data Key Value (dkv)
