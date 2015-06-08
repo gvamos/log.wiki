@@ -4,6 +4,7 @@ Reboot log
 * Clean up reboot refs
 * 8Queens
 * 8Puzzle
+* Interview dialogue 1
 
 6/3/15
 * (done) Node hello world
