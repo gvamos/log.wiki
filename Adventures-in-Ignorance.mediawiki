@@ -7,12 +7,15 @@ Sorry for the delay. I really tried to winnow them down to the most
 important ones for now, on the topics we have discussed so far.
 
 CAP Theorem
+
+
 https://en.wikipedia.org/wiki/CAP_theorem
 http://codahale.com/you-cant-sacrifice-partition-tolerance/
 https://aphyr.com/posts/313-strong-consistency-models
 https://aphyr.com/tags/jepsen
 
 Data Ingestion
+
 http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 http://radar.oreilly.com/2014/07/why-local-state-is-a-fundamental-primitive-in-stream-processing.html
 
