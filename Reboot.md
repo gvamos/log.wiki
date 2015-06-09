@@ -1,10 +1,14 @@
 Reboot log
 
+6/9/15
+* (done) Interview dialogue 1 interviewCJ
+* (done) Neila Berton
+
 6/8/15
 * (done) 8Queens (8q.py)
 * (fail) Set up Natalie's chromebook
 * 8Puzzle
-* Interview dialogue 1
+
 
 6/4/15 - 6/5/15: Vacation
 
@@ -198,7 +202,6 @@ Todo:
 * Get Android TDD restarted 
 * * [https://www.youtube.com/watch?v=z47B1nhC3K0]
 * * [https://www.youtube.com/watch?v=L-k6dpfXqBY]
-
 
 
 
