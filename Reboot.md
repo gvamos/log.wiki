@@ -2,8 +2,11 @@ Reboot log
 
 6/8/15
 * (done) 8Queens (8q.py)
+* (fail) Set up Natalie's chromebook
 * 8Puzzle
 * Interview dialogue 1
+
+6/4/15 - 6/5/15: Vacation
 
 6/3/15
 * (done) Node hello world
