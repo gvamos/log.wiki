@@ -1,8 +1,7 @@
 Reboot log
 
 6/8/15
-* Clean up reboot refs
-* 8Queens
+* (done) 8Queens (8q.py)
 * 8Puzzle
 * Interview dialogue 1
 
