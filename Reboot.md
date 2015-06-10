@@ -1,4 +1,13 @@
 Reboot log
+* Portal (Post refs, link to KB)
+* Portal to Heroku
+* SQL aggregates
+
+
+
+6/10/15
+* Portal post /api/ref
+* Portal get  /api/ref
 
 6/9/15
 * (done) Interview dialogue 1 interviewCJ
