@@ -3,6 +3,7 @@ Reboot log
 6/9/15
 * (done) Interview dialogue 1 interviewCJ
 * (done) Neila Berton
+* (done) CAP overview
 
 6/8/15
 * (done) 8Queens (8q.py)
