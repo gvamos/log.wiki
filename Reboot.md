@@ -3,7 +3,16 @@ Reboot log
 * Portal to Heroku
 * SQL aggregates
 
-
+6/11/15
+* (done) Eedan email
+* (done) Sparql query in python
+* Portal post /api/ref
+* Portal get  /api/ref
+* DrIke
+* BofA
+* Kocka
+* Sornyeteg
+* Uveg ajto
 
 6/10/15
 * Portal post /api/ref
@@ -212,7 +221,6 @@ Todo:
 * Get Android TDD restarted 
 * * [https://www.youtube.com/watch?v=z47B1nhC3K0]
 * * [https://www.youtube.com/watch?v=L-k6dpfXqBY]
-
 
 
 
