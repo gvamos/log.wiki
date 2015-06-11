@@ -5,7 +5,7 @@ Reboot log
 
 6/11/15
 * (done) Eedan email
-* (done) Sparql query in python
+* (done) Sparql query in python (batteries.py)
 * Portal post /api/ref
 * Portal get  /api/ref
 * DrIke
