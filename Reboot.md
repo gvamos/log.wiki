@@ -5,14 +5,15 @@ Reboot log
 
 6/12/15
 * (done) Node up and running Express
+* () Node express
 * (done) Respond to Sumit
+* (done) Call Eedan
+* (done) Node in IntelliJ
+* (done) SentNet battery failure rule, python client
+* Sentinet battery failure rule (Node client)
 * Mail sort
 * Review wind down
-* Node in IntelliJ
-* SentNet battery failure rule
-* Sentinet battery failure client (Python, Node)
-* (done) Call Eedan
-* (done) Sumit response
+
 
 6/11/15
 * (done) Eedan email
@@ -233,6 +234,5 @@ Todo:
 * Get Android TDD restarted 
 * * [https://www.youtube.com/watch?v=z47B1nhC3K0]
 * * [https://www.youtube.com/watch?v=L-k6dpfXqBY]
-
 
 
