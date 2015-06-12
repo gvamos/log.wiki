@@ -12,7 +12,7 @@ Reboot log
 * SentNet battery failure rule
 * Sentinet battery failure client (Python, Node)
 * (done) Call Eedan
-* Sumit response
+* (done) Sumit response
 
 6/11/15
 * (done) Eedan email
