@@ -3,6 +3,17 @@ Reboot log
 * Portal to Heroku
 * SQL aggregates
 
+6/12/15
+* (done) Node up and running Express
+* (done) Respond to Sumit
+* Mail sort
+* Review wind down
+* Node in IntelliJ
+* SentNet battery failure rule
+* Sentinet battery failure client (Python, Node)
+* (done) Call Eedan
+* Sumit response
+
 6/11/15
 * (done) Eedan email
 * (done) Sparql query in python (batteries.py)
