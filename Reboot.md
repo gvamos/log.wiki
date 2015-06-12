@@ -8,10 +8,11 @@ Reboot log
 * (done) Sparql query in python (batteries.py)
 * Portal post /api/ref
 * Portal get  /api/ref
-* DrIke
-* BofA
-* Kocka
-* Sornyeteg
+* (done) DrIke
+* (done) BofA
+* (done) Kocka
+* (done) Res
+* (done) Sornyeteg
 * Uveg ajto
 
 6/10/15
