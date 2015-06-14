@@ -5,6 +5,7 @@ Reboot log
 
 6/13/15
 * (done)ttl test suite "http://www.w3.org/TeamSubmission/turtle/tests/"
+* Lenat CYC lecture: "http://videolectures.net/bsciw08_lenat_bsw/"
 
 6/12/15
 * (done) Node up and running Express
