@@ -3,6 +3,9 @@ Reboot log
 * Portal to Heroku
 * SQL aggregates
 
+6/13/15
+* (done)ttl test suite "http://www.w3.org/TeamSubmission/turtle/tests/"
+
 6/12/15
 * (done) Node up and running Express
 * () Node express
