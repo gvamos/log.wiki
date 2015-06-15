@@ -3,9 +3,14 @@ Reboot log
 * Portal to Heroku
 * SQL aggregates
 
+6/16/15
+* Nila
+* Eedan
+* Codojo
+
 6/15/15
 * (done) Indirect backward chaining demo
-* Portal post
+* (done) Portal ref post
 
 6/13/15
 * (done)ttl test suite "http://www.w3.org/TeamSubmission/turtle/tests/"
