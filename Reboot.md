@@ -11,6 +11,13 @@ Reboot log
 6/15/15
 * (done) Indirect backward chaining demo
 * (done) Portal ref post
+* (done) SQL aggregates review 1: (group by.. having count(foo) > 10... )
+
+SELECT column_name, aggregate_function(column_name)
+FROM table_name
+WHERE column_name operator value
+GROUP BY column_name
+HAVING aggregate_function(column_name) operator value;
 
 6/13/15
 * (done)ttl test suite "http://www.w3.org/TeamSubmission/turtle/tests/"
