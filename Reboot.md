@@ -3,12 +3,24 @@ Reboot log
 * Portal to Heroku
 * SQL aggregates
 
+7/18/15
+* Lead callbacks
+
+7/17/15
+* (done) Eedan doc update
+* (done) gmail labels
+* (done) James email: SQL offer
+* (done) Barbara ping
+* Portal ref post Mongo
+* (Not done) Portal ref get Mongo
+* 
+
 6/16/15
 * (done) Nila
 * (done) Eedan (Show deductive semantic DB)
-* Codojo
-* Portal ref post Mongo
-* Portal ref get Mongo
+* (done) Codojo: Mtg with James and Barbara: James only.
+* (partial) Portal ref post Mongo
+* (Not done) Portal ref get Mongo
 
 6/15/15
 * (done) Indirect backward chaining demo
@@ -256,5 +268,4 @@ Todo:
 * Get Android TDD restarted 
 * * [https://www.youtube.com/watch?v=z47B1nhC3K0]
 * * [https://www.youtube.com/watch?v=L-k6dpfXqBY]
-
 
