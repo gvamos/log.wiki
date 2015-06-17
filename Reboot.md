@@ -12,6 +12,7 @@ Reboot log
 * (done) James email: SQL offer
 * (done) Barbara ping
 * (done) SQL aggregates review
+* (done) SentiNet to github
 * Portal ref post Mongo
 * (Not done) Portal ref get Mongo
 * 
