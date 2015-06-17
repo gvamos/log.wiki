@@ -1,7 +1,7 @@
 Reboot log
-* Portal (Post refs, link to KB)
 * Portal to Heroku
-* SQL aggregates
+* Mike Fister
+* Arup demo
 
 7/18/15
 * Lead callbacks
@@ -11,6 +11,7 @@ Reboot log
 * (done) gmail labels
 * (done) James email: SQL offer
 * (done) Barbara ping
+* (done) SQL aggregates review
 * Portal ref post Mongo
 * (Not done) Portal ref get Mongo
 * 
