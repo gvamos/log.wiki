@@ -4,8 +4,8 @@ Reboot log
 * SQL aggregates
 
 6/16/15
-* Nila
-* Eedan
+* (done) Nila
+* (done) Eedan (Show deductive semantic DB)
 * Codojo
 * Portal ref post Mongo
 * Portal ref get Mongo
