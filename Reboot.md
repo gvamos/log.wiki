@@ -3,6 +3,16 @@ Reboot log
 * Mike Fister
 * Arup demo
 
+7/19/15
+* (done) Reherse devicelink demo
+* (cancelled) Mtg. With Barbara Bickham
+* (done) Node ecmascript upgrade check [not soup yet]
+* Portal ref post Mongo
+* responses
+* Revesz supplies
+* Ping Brian
+* Status board
+* Buy HC-07 devices
 7/18/15
 * Lead callbacks
 
