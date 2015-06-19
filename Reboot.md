@@ -7,9 +7,10 @@ Reboot log
 * (done) Reherse devicelink demo
 * (cancelled) Mtg. With Barbara Bickham
 * (done) Node ecmascript upgrade check [not soup yet]
+* Revesz supplies
+* Revesz delivery
 * Portal ref post Mongo
 * responses
-* Revesz supplies
 * Ping Brian
 * Status board
 * Buy HC-07 devices
@@ -280,4 +281,3 @@ Todo:
 * Get Android TDD restarted 
 * * [https://www.youtube.com/watch?v=z47B1nhC3K0]
 * * [https://www.youtube.com/watch?v=L-k6dpfXqBY]
-
