@@ -8,13 +8,13 @@ Reboot log
 * (done) Reherse devicelink demo
 * (cancelled) Mtg. With Barbara Bickham
 * (done) Node ecmascript upgrade check [not soup yet]
-* Revesz supplies
-* Revesz delivery
-* Portal ref post Mongo
-* responses
+* (done) Revesz supplies
+* (done) responses
 * Ping Brian
+* Portal ref post Mongo
 * Status board
 * Buy HC-07 devices
+
 7/18/15
 * Lead callbacks
 
