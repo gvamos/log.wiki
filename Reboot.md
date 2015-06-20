@@ -11,7 +11,8 @@ Reboot log
 * (done) Node ecmascript upgrade check [not soup yet]
 * (done) Revesz supplies
 * (done) responses
-* Ping Brian
+* (done) Propose demo to Arup Roy, Mike Fister, Joe Devon, Haig Krikorian, Phil Weiss
+* (done) Ping Brian
 * Portal ref post Mongo
 * Status board
 * Buy HC-07 devices
