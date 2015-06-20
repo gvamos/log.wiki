@@ -1,9 +1,5 @@
 Reboot log
 * Portal to Heroku
-* Mike Fister
-* Arup demo
-* Phil Weiss
-* Joe Devon
 
 7/19/15
 * (done) Reherse devicelink demo
