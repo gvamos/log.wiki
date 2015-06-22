@@ -7,6 +7,7 @@ Reboot log
 * (done) Reassemble, Kit up BT comm demo
 * (done) BT/Sentinet demo to Jung Hee Park
 * (done) BT/Sentinet demo to Phil Weiss
+* (done) Avidity prep for "dogvacay" and "MD Insider"
 
 6/19/15
 * (done) Reherse devicelink demo
