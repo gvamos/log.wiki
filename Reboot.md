@@ -16,7 +16,7 @@ Reboot log
 * (done) Revesz supplies
 * (done) responses
 * (done) Propose demo to aroy, jfister, jdevon, hkrikorian, pweiss
-* (done) Ping Brian
+* (done) Ping Brian (Zefr mtg possible next week)
 * Portal ref post Mongo
 * Status board
 * (done) Buy HC-07 devices [Ordered HC-06.  No HC-07 found.]
