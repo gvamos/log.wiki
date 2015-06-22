@@ -19,7 +19,7 @@ Reboot log
 * (done) Ping Brian
 * Portal ref post Mongo
 * Status board
-* Buy HC-07 devices
+* (done) Buy HC-07 devices [Ordered HC-06.  No HC-07 found.]
 
 7/18/15
 * Lead callbacks
