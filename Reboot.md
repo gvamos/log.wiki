@@ -1,7 +1,12 @@
 Reboot log
 * Portal to Heroku
 
-7/19/15
+6/22/15
+* (done) Talk to Heather Didier (Alcaraz) [MD Insider, Dog Vaca]
+* (done) Petco
+* (done) Reassemble, Kit up BT comm demo
+
+6/19/15
 * (done) Reherse devicelink demo
 * (cancelled) Mtg. With Barbara Bickham
 * (done) Node ecmascript upgrade check [not soup yet]
