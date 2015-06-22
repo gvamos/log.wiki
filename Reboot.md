@@ -5,6 +5,8 @@ Reboot log
 * (done) Talk to Heather Didier (Alcaraz) [MD Insider, Dog Vaca]
 * (done) Petco
 * (done) Reassemble, Kit up BT comm demo
+* (done) BT/Sentinet demo to Jung Hee Park
+* (demo) BT/Sentinet demo to Phil Weiss
 
 6/19/15
 * (done) Reherse devicelink demo
