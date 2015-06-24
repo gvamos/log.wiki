@@ -2,8 +2,11 @@ Reboot log
 * Portal to Heroku
 
 6/23/15
-* Status board
+* (done) SearchLog  in Google docs 1501 
+* (done) Resposa
+* (done) Neila
 * Portal ref get/post Mongo (with date range)
+* 
 
 6/22/15
 * (done) Talk to Heather Didier (Alcaraz) [MD Insider, Dog Vaca]
