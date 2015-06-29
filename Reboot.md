@@ -1,6 +1,9 @@
 Reboot log
 * Portal to Heroku
 
+6/29/15
+* Why does body parser not work with express?
+
 6/23/15
 * (done) SearchLog  in Google docs 1501 
 * (done) Resposa
