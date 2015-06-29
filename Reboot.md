@@ -2,7 +2,7 @@ Reboot log
 * Portal to Heroku
 
 6/29/15
-* Why does body parser not work with express?
+* (done) Why does body parser not work with express? (Needed separate reference in package.json)
 
 6/23/15
 * (done) SearchLog  in Google docs 1501 
