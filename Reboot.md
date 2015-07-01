@@ -3,7 +3,7 @@ Reboot log
 
 7/1/15
 * MD Insider call at 2:00PM
-* Portal post to add date time stamp
+* Portal post to add date time stamp and PK constraint
 
 6/30/15
 * (done) responsa
