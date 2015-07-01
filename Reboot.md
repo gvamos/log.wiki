@@ -1,10 +1,14 @@
 Reboot log
 * Portal to Heroku
 
+7/1/15
+* MD Insider call at 2:00PM
+* Portal post to add date time stamp
+
 6/30/15
 * (done) responsa
-* Portal: reset
-* Portal: ref post
+* (done) Portal: reset
+* (done) Portal: ref post
 
 6/29/15
 * (done) Why does body parser not work with express? (Needed separate reference in package.json)
