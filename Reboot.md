@@ -2,8 +2,9 @@ Reboot log
 * Portal to Heroku
 
 7/1/15
-* (done) Dog Vacay response (Eddie Thomas)
+* (done) DVacay response (Eddie Thomas: Meet Tuesday noon in Santa Monica)
 * (done) MD Insider call at 2:00PM
+* (done) Check out Factual
 * Portal post to add date time stamp and PK constraint (_id set to key)
 
 6/30/15
