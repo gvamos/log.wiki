@@ -1,6 +1,11 @@
 Reboot log
 * Portal to Heroku
 
+6/30/15
+* (done) responsa
+* Portal: reset
+* Portal: ref post
+
 6/29/15
 * (done) Why does body parser not work with express? (Needed separate reference in package.json)
 
