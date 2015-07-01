@@ -2,6 +2,7 @@ Reboot log
 * Portal to Heroku
 
 7/1/15
+* Dog Vacay response
 * MD Insider call at 2:00PM
 * Portal post to add date time stamp and PK constraint (_id set to key)
 
