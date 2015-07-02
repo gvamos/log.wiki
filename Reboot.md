@@ -5,6 +5,7 @@ Reboot log
 * (done) DVacay response (Eddie Thomas: Meet Tuesday noon in Santa Monica)
 * (done) MD Insider call at 2:00PM
 * (done) Check out Factual
+* (done) Angular JS Brad Dayley examples: https://github.com/bwdbooks/learning-angularjs
 * Portal post to add date time stamp and PK constraint (_id set to key)
 
 6/30/15
