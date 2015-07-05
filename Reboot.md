@@ -2,6 +2,7 @@ Reboot log
 * Portal to Heroku
 
 7/5/14
+* Introduction to Angular.js in 50 Examples (part 1)
 * Angular JS: https://github.com/curran/screencasts/tree/gh-pages/introToAngular 
 7/1/15
 * (done) DVacay response (Eddie Thomas: Meet Tuesday noon in Santa Monica)
