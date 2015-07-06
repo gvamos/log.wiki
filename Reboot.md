@@ -1,6 +1,9 @@
 Reboot log
 * Portal to Heroku
 
+7/6/14
+* Angular tutorial on original website
+
 7/5/14
 * http://curran.github.io/screencasts/introToAngular/exampleViewer/#/
 * Introduction to Angular.js in 50 Examples (part 1)
