@@ -2,6 +2,7 @@ Reboot log
 * Portal to Heroku
 
 7/6/14
+* Responsa (Including Joe Devon)
 * Angular tutorial on original website
 
 7/5/14
