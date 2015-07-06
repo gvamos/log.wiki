@@ -1,9 +1,14 @@
 Reboot log
 * Portal to Heroku
 
+7/7/14
+* Response to Joe Devon
+
 7/6/14
-* Responsa (Including Joe Devon)
-* Angular tutorial on original website
+* (done) Responsa 
+* (done) Angular tutorial on original website
+* (done) Angular startup 1-4
+* Angular startup 5-7
 
 7/5/14
 * http://curran.github.io/screencasts/introToAngular/exampleViewer/#/
