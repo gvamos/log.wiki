@@ -1,14 +1,26 @@
 Reboot log
 * Portal to Heroku
 
+7/9/15
+* (done) Response to Joe Devon
+* (done) Response (other)
+
+Schedule:
+* Medtronic Minimed: Friday 7/9/15 11:00AM Ricardo Hasan
+* DogVacay: Friday 7/9/15 4:00PM Nimit Shah
+* NFL: Monday,7/13/15 200PM Michael Chi 
+
+Pending:  Virtual Tourist++
+
+
 7/7/14
-* Response to Joe Devon
+* (done) Angular startup 5-7
 
 7/6/14
 * (done) Responsa 
 * (done) Angular tutorial on original website
 * (done) Angular startup 1-4
-* Angular startup 5-7
+
 
 7/5/14
 * http://curran.github.io/screencasts/introToAngular/exampleViewer/#/
