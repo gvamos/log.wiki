@@ -4,6 +4,7 @@ Reboot log
 7/9/15
 * (done) Response to Joe Devon
 * (done) Response (other)
+* (done) PK constraint on Sentinet key
 
 Schedule:
 * Medtronic Minimed: Friday 7/9/15 11:00AM Ricardo Hasan
