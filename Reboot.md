@@ -9,6 +9,7 @@ Reboot log
 Schedule:
 * Medtronic Minimed: Friday 7/9/15 11:00AM Ricardo Hasan
 * DogVacay: Friday 7/9/15 4:00PM Nimit Shah
+* Entertainment Partners:  Monday, 7/13/15 10:00AM Shahid Mustafa
 * NFL: Monday,7/13/15 200PM Michael Chi 
 
 Pending:  Virtual Tourist++
