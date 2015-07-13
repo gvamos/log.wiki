@@ -3,6 +3,13 @@ Reboot log
 
 Pending:  Virtual Tourist++
 
+7/15/15 (Wednesday)
+* Dogvacay 9:00AM (We are at 820 Broadway, Santa Monica, 90401, First Floor. (Entrance is on the corner of Broadway and 9th street))
+* Entertainment Partners 2:00PM
+
+7/14/15 (Tuesday)
+* 
+
 7/13/15
 * (done) Entertainment Partners:  Monday, 7/13/15 10:00AM Shahid Mustafa
 * NFL: Monday,7/13/15 200PM Michael Chi 
