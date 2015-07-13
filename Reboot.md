@@ -8,7 +8,7 @@ Pending:  Virtual Tourist++
 * Entertainment Partners 2:00PM
 
 7/14/15 (Tuesday)
-* 
+* VirtualTourist 9:00AM
 
 7/13/15
 * (done) Entertainment Partners:  Monday, 7/13/15 10:00AM Shahid Mustafa
