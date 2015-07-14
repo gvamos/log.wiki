@@ -9,6 +9,17 @@ Pending:  Virtual Tourist++
 
 7/14/15 (Tuesday)
 * VirtualTourist 9:00AM
+todd ellerman/ 
+213/785-8836
+
+gm 
+* Oakwood 11:30am: jimmy chau java spring hybernate
+ basics  team lead 
+
+
+
+
+
 
 7/13/15
 * (done) Entertainment Partners:  Monday, 7/13/15 10:00AM Shahid Mustafa
