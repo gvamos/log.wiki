@@ -13,12 +13,12 @@ Pending:  Virtual Tourist++
 
 7/13/15
 * (done) Entertainment Partners:  Monday, 7/13/15 10:00AM Shahid Mustafa
-* NFL: Monday,7/13/15 200PM Michael Chi 
-* Tinder: Monday,7/13/15 400PM Levi Nitzberg
+* (done) NFL: Monday,7/13/15 200PM Michael Chi 
+* (done) Tinder: Monday,7/13/15 400PM Levi Nitzberg
 
 5/10/15:
-* Medtronic Minimed: Friday 7/10/15 11:00AM Ricardo Hasan
-* DogVacay: Friday 7/10/15 4:00PM Nimit Shah
+* (done) Medtronic Minimed: Friday 7/10/15 11:00AM Ricardo Hasan
+* (done) DogVacay: Friday 7/10/15 4:00PM Nimit Shah
 
 7/9/15
 * (done) Response to Joe Devon
