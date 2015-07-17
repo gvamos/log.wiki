@@ -3,6 +3,15 @@ Reboot log
 
 Pending:  Virtual Tourist++
 
+7/21/15
+* Oakwood Apts ??
+
+7/20/15
+* Medtronic (Ricardo Hassan et al) 10AM
+
+7/17/15
+* TrueCar (Joshua Go) 2PM
+
 7/15/15 (Wednesday)
 * Dogvacay 9:00AM (We are at 820 Broadway, Santa Monica, 90401, First Floor. (Entrance is on the corner of Broadway and 9th street))
 * Entertainment Partners 2:00PM
