@@ -4,10 +4,17 @@ Reboot log
 Pending:  Virtual Tourist++
 
 7/21/15
-* Oakwood Apts ??
+* Oakwood Apts 2 PM ??
 
 7/20/15
 * Medtronic (Ricardo Hassan et al) 10AM
+
+7/19/15
+* (done) TeamViewer
+* (done) Intro 1 to yeoman
+
+7/18/15
+* (done) Submit EP Test
 
 7/17/15 (Friday)
 * (done) TrueCar (Joshua Go) 2PM
