@@ -1,10 +1,11 @@
 Reboot log
 * Portal to Heroku
 
-Pending:  Virtual Tourist++
+7/22/15
+* PlayTika 10AM
 
 7/21/15
-* Oakwood Apts 2 PM ??
+* Oakwood Apts 3 PM ??
 
 7/20/15
 * Medtronic (Ricardo Hassan et al) 10AM
