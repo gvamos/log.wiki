@@ -3,6 +3,7 @@ Reboot log
 
 7/30/15
 * Meeting at Oakwood
+* Gambit screen
 
 7/30/15
 * 11:30AM: Personnel: Oakwood
