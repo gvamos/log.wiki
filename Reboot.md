@@ -1,6 +1,15 @@
 Reboot log
 * Portal to Heroku
 
+7/30/15
+* Meeting at Oakwood
+
+7/30/15
+* 11:30AM: Personnel: Oakwood
+
+
+7/29/15
+
 7/22/15
 * PlayTika 10AM
 
