@@ -9,12 +9,14 @@ Reboot log
 
 
 7/29/15
+* Phone screen: GumGum
 
 7/22/15
 * PlayTika 10AM
 
 7/21/15
 * Oakwood Apts 3 PM ??
+
 
 7/20/15
 * Medtronic (Ricardo Hassan et al) 10AM
