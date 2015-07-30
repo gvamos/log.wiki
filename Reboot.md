@@ -1,12 +1,16 @@
 Reboot log
 * Portal to Heroku
 
-7/30/15
-* Meeting at Oakwood (1PM-2PM)
-* Gambit screen
+8/4/15
+* Gamblitt (11:30)
 
 7/30/15
-* 11:30AM: Personnel: Oakwood
+* Meeting at Oakwood (1PM-2PM)
+
+
+7/30/15
+* (done) 11:30AM: Personnel: Oakwood
+* Gambit screen
 
 
 7/29/15
