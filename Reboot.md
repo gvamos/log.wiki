@@ -1,8 +1,8 @@
 Reboot log
 * Portal to Heroku
 
-8/4/15
-* Gamblitt (11:30)
+8/5/15
+* Gamblitt (11:00)
 
 7/30/15
 * Meeting at Oakwood (1PM-2PM)
