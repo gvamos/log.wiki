@@ -1,7 +1,10 @@
 Reboot log
 * Portal to Heroku
 
-8/5/15
+8/7/15 (Fri)
+* Disney call (3:00PM)
+
+8/5/15 (Wed)
 * Gamblitt (11:00)
 
 7/30/15
